@@ -30,6 +30,12 @@ type Reco = {
 const safe = (v: any, fb = "—") =>
   v === null || v === undefined || String(v).trim() === "" ? fb : String(v)
 
+const fmt = (s: number) => {
+  const m = Math.floor(s / 60)
+  const r = Math.floor(s % 60)
+  return `${m}:${String(r).padStart(2, "0")}`
+}
+
 export default function DJTool({ url }: { url: string }) {
   const [tracks, setTracks] = React.useState<Track[]>([])
   const [status, setStatus] = React.useState("Loading…")
@@ -42,7 +48,7 @@ export default function DJTool({ url }: { url: string }) {
   const [duration, setDuration] = React.useState(0)
   const [current, setCurrent] = React.useState(0)
 
-  // --- IA states ---
+  // IA
   const [file, setFile] = React.useState<File | null>(null)
   const [aiLoading, setAiLoading] = React.useState(false)
   const [aiResult, setAiResult] = React.useState<AIResult | null>(null)
@@ -50,7 +56,7 @@ export default function DJTool({ url }: { url: string }) {
   const [recoLoading, setRecoLoading] = React.useState(false)
   const [recommendations, setRecommendations] = React.useState<Reco[]>([])
 
-  // Load JSON
+  // Load JSON library
   React.useEffect(() => {
     let cancelled = false
     ;(async () => {
@@ -58,10 +64,11 @@ export default function DJTool({ url }: { url: string }) {
         setStatus("Loading tracks…")
         const res = await fetch(url, { cache: "no-store" })
         if (!res.ok) throw new Error(`HTTP ${res.status}`)
-        const data = (await res.json()) as Track[]
+        const data = await res.json()
         if (cancelled) return
-        setTracks(Array.isArray(data) ? data : [])
-        setStatus(`Loaded ${Array.isArray(data) ? data.length : 0} tracks`)
+        const arr = Array.isArray(data) ? (data as Track[]) : []
+        setTracks(arr)
+        setStatus(`Loaded ${arr.length} tracks`)
       } catch (e: any) {
         if (cancelled) return
         setStatus(`Failed to load JSON: ${e?.message ?? "unknown error"}`)
@@ -86,18 +93,11 @@ export default function DJTool({ url }: { url: string }) {
     const onMeta = () => setDuration(Number.isFinite(a.duration) ? a.duration : 0)
     const onEnded = () => setIsPlaying(false)
 
-    const onError = () => {
-      // @ts-ignore
-      const code = a.error?.code
-      setStatus(`Audio error (code ${code ?? "?"})`)
-    }
-
     a.addEventListener("play", onPlay)
     a.addEventListener("pause", onPause)
     a.addEventListener("timeupdate", onTime)
     a.addEventListener("loadedmetadata", onMeta)
     a.addEventListener("ended", onEnded)
-    a.addEventListener("error", onError)
 
     return () => {
       a.pause()
@@ -108,7 +108,6 @@ export default function DJTool({ url }: { url: string }) {
       a.removeEventListener("timeupdate", onTime)
       a.removeEventListener("loadedmetadata", onMeta)
       a.removeEventListener("ended", onEnded)
-      a.removeEventListener("error", onError)
     }
   }, [])
 
@@ -161,12 +160,6 @@ export default function DJTool({ url }: { url: string }) {
     setCurrent(val)
   }
 
-  const fmt = (s: number) => {
-    const m = Math.floor(s / 60)
-    const r = Math.floor(s % 60)
-    return `${m}:${String(r).padStart(2, "0")}`
-  }
-
   // --- IA calls ---
   const analyzeUpload = async () => {
     if (!file) {
@@ -182,8 +175,9 @@ export default function DJTool({ url }: { url: string }) {
       fd.append("file", file)
 
       const res = await fetch("/api/recognize", { method: "POST", body: fd })
-      if (!res.ok) throw new Error(`HTTP ${res.status}`)
-      const data = await res.json()
+      const data = await res.json().catch(() => ({}))
+
+      if (!res.ok) throw new Error(data?.error || `HTTP ${res.status}`)
 
       setAiResult({
         predicted_subgenre: String(data.predicted_subgenre ?? "unknown"),
@@ -199,7 +193,6 @@ export default function DJTool({ url }: { url: string }) {
     }
   }
 
-  // Analyze from a library track
   const analyzeFromLibrary = async (t: Track) => {
     const seed = String(t.audio_url || "")
     if (!seed) {
@@ -217,8 +210,8 @@ export default function DJTool({ url }: { url: string }) {
         body: JSON.stringify({ filename: seed }),
       })
 
-      if (!res.ok) throw new Error(`HTTP ${res.status}`)
-      const data = await res.json()
+      const data = await res.json().catch(() => ({}))
+      if (!res.ok) throw new Error(data?.error || `HTTP ${res.status}`)
 
       setAiResult({
         predicted_subgenre: String(data.predicted_subgenre ?? "unknown"),
@@ -226,7 +219,7 @@ export default function DJTool({ url }: { url: string }) {
         embedding: Array.isArray(data.embedding) ? data.embedding : undefined,
         seed_audio_url: seed,
       })
-      setStatus(`Analysis complete (library): ${safe(t.artist)} — ${safe(t.title)}`)
+      setStatus(`Analysis complete: ${safe(t.artist)} — ${safe(t.title)}`)
     } catch (e: any) {
       setStatus(`Analyze library failed: ${e?.message ?? "unknown error"}`)
     } finally {
@@ -253,8 +246,8 @@ export default function DJTool({ url }: { url: string }) {
         }),
       })
 
-      if (!res.ok) throw new Error(`HTTP ${res.status}`)
-      const data = await res.json()
+      const data = await res.json().catch(() => ({}))
+      if (!res.ok) throw new Error(data?.error || `HTTP ${res.status}`)
 
       setRecommendations(Array.isArray(data.recommendations) ? data.recommendations : [])
       setStatus("Recommendations ready")
@@ -275,290 +268,149 @@ export default function DJTool({ url }: { url: string }) {
         })
 
   return (
-    <div
-      className={`djtool ${aiLoading ? "is-analyzing" : ""}`}
-      style={{ position: "relative", minHeight: "100vh", overflow: "hidden" }}
-    >
+    <div className={`dj-root ${(aiLoading || recoLoading) ? "is-busy" : ""}`}>
       {/* Background */}
-      <div className="djtool__glows">
-        <div
-          className="djtool__glow"
-          style={{
-            position: "absolute",
-            top: -180,
-            left: "50%",
-            width: 540,
-            height: 540,
-            transform: "translateX(-50%)",
-            borderRadius: 999,
-            background: "rgba(168,85,247,0.25)",
-            filter: "blur(120px)",
-          }}
-        />
-        <div
-          className="djtool__glow"
-          style={{
-            position: "absolute",
-            top: 160,
-            left: 40,
-            width: 460,
-            height: 460,
-            borderRadius: 999,
-            background: "rgba(34,211,238,0.18)",
-            filter: "blur(120px)",
-          }}
-        />
-        <div
-          className="djtool__glow"
-          style={{
-            position: "absolute",
-            bottom: -120,
-            right: -120,
-            width: 560,
-            height: 560,
-            borderRadius: 999,
-            background: "rgba(249,115,22,0.14)",
-            filter: "blur(140px)",
-          }}
-        />
-        <div
-          style={{
-            position: "absolute",
-            inset: 0,
-            background:
-              "linear-gradient(to bottom, rgba(0,0,0,0.15), rgba(0,0,0,0.6), rgba(0,0,0,0.9))",
-          }}
-        />
+      <div className="dj-bg" aria-hidden="true">
+        <div className="dj-blob dj-blob--v" />
+        <div className="dj-blob dj-blob--c" />
+        <div className="dj-blob dj-blob--p" />
+        <div className="dj-vignette" />
+        <div className="dj-grain" />
       </div>
 
-      {/* Content */}
-      <div style={{ position: "relative", maxWidth: 1100, margin: "0 auto", padding: "40px 24px 110px" }}>
-        <div style={{ display: "grid", gridTemplateColumns: "1fr 360px", gap: 18, alignItems: "start" }}>
-          {/* Left */}
-          <div>
-            <div style={{ marginBottom: 18 }}>
-              <div style={{ fontSize: 12, opacity: 0.7 }}>{status}</div>
-              <h1 style={{ margin: "10px 0 0", fontSize: 40, letterSpacing: -0.5 }}>DJTool</h1>
-              <p style={{ marginTop: 10, opacity: 0.75, maxWidth: 560 }}>
-                Search, play, and explore your techno library — then we plug in recognition + recommendations.
-              </p>
-            </div>
-
-            <div
-              style={{
-                borderRadius: 18,
-                border: "1px solid rgba(255,255,255,0.10)",
-                background: "rgba(255,255,255,0.06)",
-                padding: 14,
-                backdropFilter: "blur(14px)",
-                marginBottom: 16,
-              }}
-            >
-              <input
-                value={query}
-                onChange={(e) => setQuery(e.target.value)}
-                placeholder="Search artist / title / subgenre…"
-                style={{
-                  width: "100%",
-                  borderRadius: 14,
-                  border: "1px solid rgba(255,255,255,0.10)",
-                  background: "rgba(0,0,0,0.35)",
-                  padding: "14px 14px",
-                  color: "#f4f4f5",
-                  outline: "none",
-                }}
-              />
-            </div>
-
-            {q.length === 0 && (
-              <div style={{ padding: "10px 2px", opacity: 0.7 }}>Start typing to search your library…</div>
-            )}
-
-            <div
-              style={{
-                borderRadius: 18,
-                border: "1px solid rgba(255,255,255,0.10)",
-                background: "rgba(255,255,255,0.06)",
-                backdropFilter: "blur(14px)",
-                overflow: "hidden",
-              }}
-            >
-              {filtered.slice(0, 200).map((t, i) => (
-                <div key={t.id ?? i} style={{ display: "flex", gap: 10, borderBottom: "1px solid rgba(255,255,255,0.06)" }}>
-                  <button
-                    className="djbtn"
-                    onClick={() => play(t)}
-                    disabled={!t.audio_url}
-                    style={{
-                      flex: 1,
-                      textAlign: "left",
-                      padding: "16px 18px",
-                      border: 0,
-                      background: active?.id === t.id ? "rgba(255,255,255,0.06)" : "transparent",
-                      color: "#f4f4f5",
-                      cursor: t.audio_url ? "pointer" : "not-allowed",
-                      opacity: t.audio_url ? 1 : 0.5,
-                    }}
-                  >
-                    <div style={{ display: "flex", justifyContent: "space-between", gap: 18 }}>
-                      <div style={{ minWidth: 0 }}>
-                        <div style={{ fontWeight: 600, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
-                          {safe(t.artist)} — {safe(t.title)}
-                        </div>
-                        <div style={{ marginTop: 6, fontSize: 13, opacity: 0.65 }}>
-                          {safe(t.subgenre)} · {safe(t.bpm)} BPM
-                        </div>
-                      </div>
-                      <div style={{ flex: "0 0 auto", opacity: 0.9 }}>{t.audio_url ? "▶" : "—"}</div>
-                    </div>
-                  </button>
-
-                  <button
-                    className="djbtn"
-                    onClick={() => analyzeFromLibrary(t)}
-                    disabled={!t.audio_url || aiLoading}
-                    title="Analyze this library track (no upload)"
-                    style={{
-                      width: 44,
-                      margin: 10,
-                      borderRadius: 12,
-                      border: "1px solid rgba(255,255,255,0.12)",
-                      background: "rgba(255,255,255,0.06)",
-                      color: "#f4f4f5",
-                      cursor: !t.audio_url || aiLoading ? "not-allowed" : "pointer",
-                      opacity: !t.audio_url || aiLoading ? 0.5 : 1,
-                    }}
-                  >
-                    AI
-                  </button>
-                </div>
-              ))}
-              {q.length > 0 && <div style={{ padding: "10px 18px", fontSize: 12, opacity: 0.55 }}>(Showing first 200 results)</div>}
-            </div>
+      <div className="dj-shell">
+        {/* HERO */}
+        <header className="dj-hero">
+          <div className="dj-topline">
+            <div className="dj-kicker">Status</div>
+            <div className="dj-status">{status}</div>
           </div>
 
-          {/* Right */}
-          <div
-            style={{
-              borderRadius: 18,
-              border: "1px solid rgba(255,255,255,0.10)",
-              background: "rgba(255,255,255,0.06)",
-              backdropFilter: "blur(14px)",
-              padding: 14,
-              position: "sticky",
-              top: 18,
-            }}
-          >
-            <div style={{ fontWeight: 700, marginBottom: 10 }}>Analyze a track</div>
+          <h1 className="dj-title">DJTool</h1>
+          <p className="dj-subtitle">
+            Dark techno library — play, analyze, and generate recommendations. Organic motion, cinematic glow.
+          </p>
 
-            {/* Upload (custom label => bouton visible partout) */}
-            <label
-              className="djbtn"
-              style={{
-                display: "block",
-                marginTop: 10,
-                borderRadius: 14,
-                border: "1px dashed rgba(255,255,255,0.25)",
-                padding: "14px",
-                textAlign: "center",
-                cursor: "pointer",
-                background: "rgba(0,0,0,0.35)",
-              }}
-            >
+          <div className="dj-searchWrap">
+            <input
+              className="dj-search"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder="Search artist / title / subgenre…"
+            />
+            {q.length === 0 && <div className="dj-searchHint">Start typing to search your library…</div>}
+          </div>
+
+          {/* Actions centered */}
+          <div className="dj-actions">
+            <label className="dj-upload">
               <input
                 type="file"
                 accept="audio/*"
                 onChange={(e) => setFile(e.target.files?.[0] ?? null)}
                 style={{ display: "none" }}
               />
-
-              <div style={{ fontWeight: 600 }}>{file ? "Change audio file" : "Upload audio file"}</div>
-
-              <div style={{ fontSize: 12, opacity: 0.7, marginTop: 6 }}>{file ? file.name : "MP3, WAV, AIFF…"}</div>
+              <div className="dj-uploadTitle">{file ? "Change audio file" : "Upload audio file"}</div>
+              <div className="dj-uploadMeta">{file ? file.name : "MP3, WAV, AIFF…"}</div>
             </label>
 
-            <div style={{ display: "flex", gap: 10, marginTop: 12 }}>
-              <button
-                className="djbtn"
-                onClick={analyzeUpload}
-                disabled={!file || aiLoading}
-                style={{
-                  flex: 1,
-                  borderRadius: 14,
-                  border: "1px solid rgba(255,255,255,0.12)",
-                  background: "rgba(255,255,255,0.06)",
-                  color: "#f4f4f5",
-                  padding: "10px 12px",
-                  cursor: !file || aiLoading ? "not-allowed" : "pointer",
-                  opacity: !file || aiLoading ? 0.5 : 1,
-                }}
-              >
-                {aiLoading ? <span className="analyzing-pulse">Analyzing…</span> : "Analyze upload"}
-              </button>
+            <button className="dj-btn" onClick={analyzeUpload} disabled={!file || aiLoading}>
+              {aiLoading ? "Analyzing…" : "Analyze upload"}
+            </button>
 
-              <button
-                className="djbtn"
-                onClick={fetchRecommendations}
-                disabled={!aiResult || recoLoading}
-                style={{
-                  flex: 1,
-                  borderRadius: 14,
-                  border: "1px solid rgba(255,255,255,0.12)",
-                  background: "rgba(255,255,255,0.06)",
-                  color: "#f4f4f5",
-                  padding: "10px 12px",
-                  cursor: !aiResult || recoLoading ? "not-allowed" : "pointer",
-                  opacity: !aiResult || recoLoading ? 0.5 : 1,
-                }}
-              >
-                {recoLoading ? <span className="analyzing-pulse">Loading…</span> : "Get recos"}
-              </button>
+            <button className="dj-btn dj-btn--glow" onClick={fetchRecommendations} disabled={!aiResult || recoLoading}>
+              {recoLoading ? "Loading…" : "Get recos"}
+            </button>
+          </div>
+        </header>
+
+        {/* MAIN */}
+        <div className="dj-main">
+          {/* Library */}
+          <section className="dj-panel">
+            <div className="dj-panelHead">
+              <div className="dj-panelTitle">Library</div>
+              <div className="dj-panelMeta">{q.length ? `Results: ${Math.min(filtered.length, 200)}` : "Type to search"}</div>
             </div>
 
-            <div style={{ marginTop: 12, fontSize: 12, opacity: 0.75 }}>
-              {file ? `File: ${file.name}` : "No file selected"}
-            </div>
+            {q.length === 0 ? (
+              <div className="dj-empty">Search to browse tracks.</div>
+            ) : (
+              <div className="dj-list">
+                {filtered.slice(0, 200).map((t, i) => (
+                  <div key={t.id ?? i} className={`dj-row ${active?.id === t.id ? "is-active" : ""}`}>
+                    <button className="dj-rowMain" onClick={() => play(t)} disabled={!t.audio_url}>
+                      <div className="dj-rowTop">
+                        <div className="dj-rowName">
+                          {safe(t.artist)} — {safe(t.title)}
+                        </div>
+                        <div className="dj-rowIcon">{t.audio_url ? "▶" : "—"}</div>
+                      </div>
 
-            <div style={{ marginTop: 14, borderTop: "1px solid rgba(255,255,255,0.10)", paddingTop: 12 }}>
-              <div style={{ fontWeight: 700, marginBottom: 8 }}>Result</div>
+                      <div className="dj-rowMeta">
+                        <span className="dj-pill">{safe(t.subgenre)}</span>
+                        <span className="dj-dot" />
+                        <span className="dj-pill">{safe(t.bpm)} BPM</span>
+                      </div>
+                    </button>
 
-              {/* Pulse “Analyzing…” */}
-              {aiLoading && (
-                <div className="analyzing-pulse" style={{ fontSize: 13, opacity: 0.65 }}>
-                  Analyzing…
-                </div>
-              )}
-
-              {/* Reveal result */}
-              {aiResult ? (
-                <div className="result-reveal" style={{ fontSize: 13, lineHeight: 1.45, opacity: 0.85 }}>
-                  <div>
-                    <span style={{ opacity: 0.7 }}>Predicted:</span>{" "}
-                    <span style={{ fontWeight: 700 }}>{aiResult.predicted_subgenre}</span>
+                    <button className="dj-aiBtn" onClick={() => analyzeFromLibrary(t)} disabled={!t.audio_url || aiLoading} title="Analyze this track">
+                      AI
+                    </button>
                   </div>
-                  <div>
-                    <span style={{ opacity: 0.7 }}>Confidence:</span>{" "}
-                    <span style={{ fontWeight: 700 }}>{Math.round(aiResult.confidence * 100)}%</span>
-                  </div>
-                  <div style={{ marginTop: 6, fontSize: 12, opacity: 0.7 }}>
-                    seed_audio_url: {aiResult.seed_audio_url ? "yes" : "no"}
-                  </div>
-                </div>
-              ) : (
-                !aiLoading && <div style={{ fontSize: 13, opacity: 0.65 }}>Run an analysis first.</div>
-              )}
-            </div>
+                ))}
+                {filtered.length > 200 && <div className="dj-empty">(Showing first 200 results)</div>}
+              </div>
+            )}
+          </section>
 
-            <div style={{ marginTop: 14, borderTop: "1px solid rgba(255,255,255,0.10)", paddingTop: 12 }}>
-              <div style={{ fontWeight: 700, marginBottom: 8 }}>Recommendations</div>
+          {/* Right side: result + recos */}
+          <aside className="dj-side">
+            <section className="dj-panel">
+              <div className="dj-panelHead">
+                <div className="dj-panelTitle">Result</div>
+                <div className="dj-panelMeta">{aiResult ? "Ready" : "—"}</div>
+              </div>
+
+              <div className="dj-result">
+                {aiResult ? (
+                  <>
+                    <div className="dj-resultLine">
+                      <span className="dj-muted">Predicted</span>
+                      <span className="dj-strong">{aiResult.predicted_subgenre}</span>
+                    </div>
+
+                    <div className="dj-resultLine">
+                      <span className="dj-muted">Confidence</span>
+                      <span className="dj-strong">{Math.round(aiResult.confidence * 100)}%</span>
+                    </div>
+
+                    <div className="dj-meter" aria-hidden="true">
+                      <div className="dj-meterFill" style={{ width: `${Math.max(0, Math.min(1, aiResult.confidence)) * 100}%` }} />
+                    </div>
+
+                    <div className="dj-empty" style={{ paddingTop: 12 }}>
+                      seed_audio_url: {aiResult.seed_audio_url ? "yes" : "no"}
+                    </div>
+                  </>
+                ) : (
+                  <div className="dj-empty">Run an analysis (upload or AI button) first.</div>
+                )}
+              </div>
+
+              <div className="dj-panelHead" style={{ borderTop: "1px solid rgba(255,255,255,0.06)" }}>
+                <div className="dj-panelTitle">Recommendations</div>
+                <div className="dj-panelMeta">{recommendations.length ? recommendations.length : "—"}</div>
+              </div>
+
               {recommendations.length === 0 ? (
-                <div style={{ fontSize: 13, opacity: 0.65 }}>No recommendations yet.</div>
+                <div className="dj-empty">No recommendations yet.</div>
               ) : (
-                <div className="result-reveal" style={{ display: "flex", flexDirection: "column", gap: 8 }}>
+                <div className="dj-recos">
                   {recommendations.map((r, idx) => (
                     <button
                       key={idx}
-                      className="djbtn"
+                      className="dj-reco"
                       onClick={() =>
                         play({
                           artist: r.artist,
@@ -570,64 +422,49 @@ export default function DJTool({ url }: { url: string }) {
                         })
                       }
                       disabled={!r.audio_url}
-                      style={{
-                        textAlign: "left",
-                        borderRadius: 14,
-                        border: "1px solid rgba(255,255,255,0.08)",
-                        background: "rgba(0,0,0,0.25)",
-                        padding: "10px 10px",
-                        color: "#f4f4f5",
-                        cursor: r.audio_url ? "pointer" : "not-allowed",
-                        opacity: r.audio_url ? 1 : 0.5,
-                      }}
                     >
-                      <div style={{ display: "flex", justifyContent: "space-between", gap: 10 }}>
-                        <div style={{ minWidth: 0 }}>
-                          <div style={{ fontWeight: 700, fontSize: 13, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
-                            {safe(r.artist)} — {safe(r.title)}
-                          </div>
-                          <div style={{ marginTop: 4, fontSize: 12, opacity: 0.65 }}>
-                            {safe(r.subgenre)} · {safe(r.bpm)} BPM{" "}
-                            {typeof r.score === "number" ? `· score ${r.score.toFixed(3)}` : ""}
-                          </div>
+                      <div className="dj-recoTop">
+                        <div className="dj-recoName">
+                          {safe(r.artist)} — {safe(r.title)}
                         </div>
+                        <div className="dj-rowIcon">{r.audio_url ? "▶" : "—"}</div>
+                      </div>
 
-                        <div style={{ flex: "0 0 auto", opacity: 0.9 }}>{r.audio_url ? "▶" : "—"}</div>
+                      <div className="dj-recoMeta">
+                        <span className="dj-pill">{safe(r.subgenre)}</span>
+                        <span className="dj-dot" />
+                        <span className="dj-pill">{safe(r.bpm)} BPM</span>
+                        {typeof r.score === "number" && (
+                          <>
+                            <span className="dj-dot" />
+                            <span className="dj-pill">score {r.score.toFixed(3)}</span>
+                          </>
+                        )}
                       </div>
                     </button>
                   ))}
                 </div>
               )}
-            </div>
-          </div>
+            </section>
+          </aside>
         </div>
       </div>
 
-      {/* Sticky Player */}
-      <div
-        style={{
-          position: "fixed",
-          left: 0,
-          right: 0,
-          bottom: 0,
-          borderTop: "1px solid rgba(255,255,255,0.10)",
-          background: "rgba(0,0,0,0.65)",
-          backdropFilter: "blur(14px)",
-          padding: "14px 18px",
-        }}
-      >
-        <div style={{ maxWidth: 1100, margin: "0 auto", display: "flex", gap: 14, alignItems: "center" }}>
-          <div style={{ flex: 1, minWidth: 0 }}>
-            <div className="fade-swap" style={{ fontWeight: 600, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
+      {/* Player */}
+      <div className="dj-player">
+        <div className="dj-playerInner">
+          <div className="dj-now">
+            <div className="dj-nowTitle">
               {active ? `${safe(active.artist)} — ${safe(active.title)}` : "Select a track"}
             </div>
-            <div style={{ fontSize: 13, opacity: 0.65 }}>
-              {active ? `${safe(active.subgenre)} · ${safe(active.bpm)} BPM` : "Click a track to start playing"}
+            <div className="dj-nowMeta">
+              {active ? `${safe(active.subgenre)} · ${safe(active.bpm)} BPM` : "Click a track or a recommendation to play"}
             </div>
 
-            <div style={{ marginTop: 8, display: "flex", gap: 10, alignItems: "center" }}>
-              <div style={{ width: 44, fontSize: 12, opacity: 0.65 }}>{fmt(current)}</div>
+            <div className="dj-scrub">
+              <div className="dj-time">{fmt(current)}</div>
               <input
+                className="dj-range"
                 type="range"
                 min={0}
                 max={Math.max(0, duration)}
@@ -635,45 +472,19 @@ export default function DJTool({ url }: { url: string }) {
                 value={Math.min(current, duration || 0)}
                 onChange={(e) => seek(Number(e.target.value))}
                 disabled={!active}
-                style={{ flex: 1 }}
               />
-              <div style={{ width: 44, textAlign: "right", fontSize: 12, opacity: 0.65 }}>{fmt(duration)}</div>
+              <div className="dj-time dj-time--r">{fmt(duration)}</div>
             </div>
           </div>
 
-          <button
-            className="djbtn"
-            onClick={toggle}
-            disabled={!active}
-            style={{
-              borderRadius: 14,
-              border: "1px solid rgba(255,255,255,0.12)",
-              background: "rgba(255,255,255,0.06)",
-              color: "#f4f4f5",
-              padding: "10px 14px",
-              cursor: active ? "pointer" : "not-allowed",
-              opacity: active ? 1 : 0.5,
-            }}
-          >
-            {isPlaying ? "Pause" : "Play"}
-          </button>
-
-          <button
-            className="djbtn"
-            onClick={stop}
-            disabled={!active}
-            style={{
-              borderRadius: 14,
-              border: "1px solid rgba(255,255,255,0.12)",
-              background: "rgba(255,255,255,0.06)",
-              color: "#f4f4f5",
-              padding: "10px 14px",
-              cursor: active ? "pointer" : "not-allowed",
-              opacity: active ? 1 : 0.5,
-            }}
-          >
-            Stop
-          </button>
+          <div className="dj-transport">
+            <button className="dj-btn" onClick={toggle} disabled={!active}>
+              {isPlaying ? "Pause" : "Play"}
+            </button>
+            <button className="dj-btn" onClick={stop} disabled={!active}>
+              Stop
+            </button>
+          </div>
         </div>
       </div>
     </div>
