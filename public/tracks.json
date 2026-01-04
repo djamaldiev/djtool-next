@@ -1,0 +1,3914 @@
+[
+  {
+    "id": "000001.mp3",
+    "artist": "djmisjah",
+    "title": "access",
+    "bpm": "142",
+    "subgenre": "acidtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/acidtechno1.mp3"
+  },
+  {
+    "id": "000002.mp3",
+    "artist": "emanueltop",
+    "title": "turkishbazar",
+    "bpm": "132",
+    "subgenre": "acidtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/acidtechno2.mp3"
+  },
+  {
+    "id": "000003.mp3",
+    "artist": "hardfloor",
+    "title": "acperience",
+    "bpm": "125",
+    "subgenre": "acidtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/acidtechno3.mp3"
+  },
+  {
+    "id": "000004.mp3",
+    "artist": "joshwink",
+    "title": "higherstateofconsciousness",
+    "bpm": "134",
+    "subgenre": "acidtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/acidtechno4.mp3"
+  },
+  {
+    "id": "000005.mp3",
+    "artist": "solarquest",
+    "title": "acidairraid",
+    "bpm": "75",
+    "subgenre": "acidtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/acidtechno5.mp3"
+  },
+  {
+    "id": "000006.mp3",
+    "artist": "steveparker",
+    "title": "acidmachine",
+    "bpm": "130",
+    "subgenre": "acidtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/acidtechno6.mp3"
+  },
+  {
+    "id": "000007.mp3",
+    "artist": "hardfloor",
+    "title": "acperience1",
+    "bpm": "125",
+    "subgenre": "acidtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/acidtechno7.mp3"
+  },
+  {
+    "id": "000008.mp3",
+    "artist": "djmisjahanddjtim",
+    "title": "access",
+    "bpm": "142",
+    "subgenre": "acidtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/acidtechno8.mp3"
+  },
+  {
+    "id": "000009.mp3",
+    "artist": "joshwink",
+    "title": "higherstateofconsciousnesstweekinacidfunk",
+    "bpm": "126",
+    "subgenre": "acidtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/acidtechno9.mp3"
+  },
+  {
+    "id": "000010.mp3",
+    "artist": "emmanueltop",
+    "title": "turkishbazar",
+    "bpm": "132",
+    "subgenre": "acidtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/acidtechno10.mp3"
+  },
+  {
+    "id": "000011.mp3",
+    "artist": "emmanueltop",
+    "title": "acidphase",
+    "bpm": "135",
+    "subgenre": "acidtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/acidtechno11.mp3"
+  },
+  {
+    "id": "000012.mp3",
+    "artist": "plastikman",
+    "title": "spastik",
+    "bpm": "126",
+    "subgenre": "acidtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/acidtechno12.mp3"
+  },
+  {
+    "id": "000013.mp3",
+    "artist": "richiehawtin",
+    "title": "callitwhatyouwant",
+    "bpm": "128",
+    "subgenre": "acidtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/acidtechno13.mp3"
+  },
+  {
+    "id": "000014.mp3",
+    "artist": "hardfloor",
+    "title": "mahoganyroots",
+    "bpm": "136",
+    "subgenre": "acidtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/acidtechno14.mp3"
+  },
+  {
+    "id": "000015.mp3",
+    "artist": "afx",
+    "title": "analoguebubblebath",
+    "bpm": "124",
+    "subgenre": "acidtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/acidtechno15.mp3"
+  },
+  {
+    "id": "000016.mp3",
+    "artist": "aguycalledgerald",
+    "title": "fx",
+    "bpm": "117",
+    "subgenre": "acidtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/acidtechno16.mp3"
+  },
+  {
+    "id": "000017.mp3",
+    "artist": "woodymcbride",
+    "title": "basketballheroes",
+    "bpm": "128",
+    "subgenre": "acidtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/acidtechno17.mp3"
+  },
+  {
+    "id": "000018.mp3",
+    "artist": "carilekebusch",
+    "title": "madpoet",
+    "bpm": "132",
+    "subgenre": "acidtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/acidtechno18.mp3"
+  },
+  {
+    "id": "000019.mp3",
+    "artist": "chrisliberator",
+    "title": "londonacidcity",
+    "bpm": "74",
+    "subgenre": "acidtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/acidtechno19.mp3"
+  },
+  {
+    "id": "000020.mp3",
+    "artist": "davethedrummer",
+    "title": "hydraulix09",
+    "bpm": "142",
+    "subgenre": "acidtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/acidtechno20.mp3"
+  },
+  {
+    "id": "000021.mp3",
+    "artist": "thegeezer",
+    "title": "madcowsonacid",
+    "bpm": "158",
+    "subgenre": "acidtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/acidtechno21.mp3"
+  },
+  {
+    "id": "000022.mp3",
+    "artist": "acidjunkies",
+    "title": "sector9",
+    "bpm": "132",
+    "subgenre": "acidtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/acidtechno22.mp3"
+  },
+  {
+    "id": "000023.mp3",
+    "artist": "daveangel",
+    "title": "topiostealthfighteracidmix",
+    "bpm": "139",
+    "subgenre": "acidtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/acidtechno23.mp3"
+  },
+  {
+    "id": "000024.mp3",
+    "artist": "mikedearborn",
+    "title": "birdsone",
+    "bpm": "139",
+    "subgenre": "acidtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/acidtechno24.mp3"
+  },
+  {
+    "id": "000025.mp3",
+    "artist": "thomaspheckmann",
+    "title": "amphetamine",
+    "bpm": "143",
+    "subgenre": "acidtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/acidtechno25.mp3"
+  },
+  {
+    "id": "000026.mp3",
+    "artist": "greenvelvet",
+    "title": "lalalandacidmix",
+    "bpm": "127",
+    "subgenre": "acidtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/acidtechno26.mp3"
+  },
+  {
+    "id": "000027.mp3",
+    "artist": "djhmc",
+    "title": "6am",
+    "bpm": "136",
+    "subgenre": "acidtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/acidtechno27.mp3"
+  },
+  {
+    "id": "000028.mp3",
+    "artist": "adambeyer",
+    "title": "remainingsiiiacidmix",
+    "bpm": "134",
+    "subgenre": "acidtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/acidtechno28.mp3"
+  },
+  {
+    "id": "000029.mp3",
+    "artist": "bensims",
+    "title": "acidmode",
+    "bpm": "133",
+    "subgenre": "acidtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/acidtechno29.mp3"
+  },
+  {
+    "id": "000030.mp3",
+    "artist": "julianliberator",
+    "title": "saturdaynightteenagepigmentabuseafterhoursoriginalmix",
+    "bpm": "70",
+    "subgenre": "acidtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/acidtechno30.mp3"
+  },
+  {
+    "id": "000031.mp3",
+    "artist": "ddr",
+    "title": "gottabedown",
+    "bpm": "73",
+    "subgenre": "acidtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/acidtechno31.mp3"
+  },
+  {
+    "id": "000032.mp3",
+    "artist": "solrayanddarkbydesign",
+    "title": "nowheretohide",
+    "bpm": "139",
+    "subgenre": "acidtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/acidtechno32.mp3"
+  },
+  {
+    "id": "000033.mp3",
+    "artist": "djrush",
+    "title": "ridersonthestorm",
+    "bpm": "73",
+    "subgenre": "acidtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/acidtechno33.mp3"
+  },
+  {
+    "id": "000034.mp3",
+    "artist": "thomasschumacher",
+    "title": "whenirockacidversion",
+    "bpm": "138",
+    "subgenre": "acidtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/acidtechno34.mp3"
+  },
+  {
+    "id": "000035.mp3",
+    "artist": "joeybeltram",
+    "title": "energyflashacidadjacent",
+    "bpm": "123",
+    "subgenre": "acidtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/acidtechno35.mp3"
+  },
+  {
+    "id": "000036.mp3",
+    "artist": "theadvent",
+    "title": "badboy",
+    "bpm": "75",
+    "subgenre": "acidtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/acidtechno36.mp3"
+  },
+  {
+    "id": "000037.mp3",
+    "artist": "djvitamind",
+    "title": "lasttrack",
+    "bpm": "100",
+    "subgenre": "acidtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/acidtechno37.mp3"
+  },
+  {
+    "id": "000038.mp3",
+    "artist": "anumberofnames",
+    "title": "sharevari",
+    "bpm": "128",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit1.mp3"
+  },
+  {
+    "id": "000039.mp3",
+    "artist": "innercity",
+    "title": "goodlife",
+    "bpm": "121",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit2.mp3"
+  },
+  {
+    "id": "000040.mp3",
+    "artist": "jeffmills",
+    "title": "thebells",
+    "bpm": "138",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit3.mp3"
+  },
+  {
+    "id": "000041.mp3",
+    "artist": "model500",
+    "title": "offtobattle",
+    "bpm": "127",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit4.mp3"
+  },
+  {
+    "id": "000042.mp3",
+    "artist": "roberthood",
+    "title": "minus",
+    "bpm": "139",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit5.mp3"
+  },
+  {
+    "id": "000043.mp3",
+    "artist": "carlcraig",
+    "title": "sciencefiction",
+    "bpm": "130",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit%206.mp3"
+  },
+  {
+    "id": "000044.mp3",
+    "artist": "carlcraig",
+    "title": "televisedgreensmoke",
+    "bpm": "121",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit%207.mp3"
+  },
+  {
+    "id": "000045.mp3",
+    "artist": "djrolando",
+    "title": "knightofthejaguar",
+    "bpm": "69",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit%208.mp3"
+  },
+  {
+    "id": "000046.mp3",
+    "artist": "drexciya",
+    "title": "aquarazorda",
+    "bpm": "126",
+    "subgenre": "detroittechno",
+    "audio_url": null
+  },
+  {
+    "id": "000047.mp3",
+    "artist": "drexciya",
+    "title": "bubblemetropolis",
+    "bpm": "65",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit%2010.mp3"
+  },
+  {
+    "id": "000048.mp3",
+    "artist": "drexciya",
+    "title": "andreaensanddunes",
+    "bpm": "133",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit%2011.mp3"
+  },
+  {
+    "id": "000049.mp3",
+    "artist": "drexciya",
+    "title": "wavejumper",
+    "bpm": "127",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit%2012.mp3"
+  },
+  {
+    "id": "000050.mp3",
+    "artist": "floorplan",
+    "title": "nevergrowold",
+    "bpm": "132",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit%2013.mp3"
+  },
+  {
+    "id": "000051.mp3",
+    "artist": "innercity",
+    "title": "bigfun",
+    "bpm": "120",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit%2014.mp3"
+  },
+  {
+    "id": "000052.mp3",
+    "artist": "jeffmills",
+    "title": "changesoflife",
+    "bpm": "136",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit%2015.mp3"
+  },
+  {
+    "id": "000053.mp3",
+    "artist": "jeffmills",
+    "title": "gammaplayer",
+    "bpm": "67",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit%2016.mp3"
+  },
+  {
+    "id": "000054.mp3",
+    "artist": "jeffmills",
+    "title": "theextremist",
+    "bpm": "144",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit%2017.mp3"
+  },
+  {
+    "id": "000055.mp3",
+    "artist": "kennylarkin",
+    "title": "glob",
+    "bpm": "125",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit%2018.mp3"
+  },
+  {
+    "id": "000056.mp3",
+    "artist": "kennylarkin",
+    "title": "metaphor",
+    "bpm": "135",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit%2019.mp3"
+  },
+  {
+    "id": "000057.mp3",
+    "artist": "kylehall",
+    "title": "finnapop",
+    "bpm": "74",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit%2020.mp3"
+  },
+  {
+    "id": "000058.mp3",
+    "artist": "kylehall",
+    "title": "ghosten",
+    "bpm": "119",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit%2021.mp3"
+  },
+  {
+    "id": "000059.mp3",
+    "artist": "loshermanos",
+    "title": "birthof3000",
+    "bpm": "129",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit%2022.mp3"
+  },
+  {
+    "id": "000060.mp3",
+    "artist": "model500",
+    "title": "future",
+    "bpm": "128",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit%2023.mp3"
+  },
+  {
+    "id": "000061.mp3",
+    "artist": "model500",
+    "title": "nightdrivethrubabylon",
+    "bpm": "127",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit%2024.mp3"
+  },
+  {
+    "id": "000062.mp3",
+    "artist": "model500",
+    "title": "noufos",
+    "bpm": "128",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit%2025.mp3"
+  },
+  {
+    "id": "000063.mp3",
+    "artist": "moodymann",
+    "title": "shadesofjae",
+    "bpm": "121",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit%2026.mp3"
+  },
+  {
+    "id": "000064.mp3",
+    "artist": "moodymann",
+    "title": "sundaymorning",
+    "bpm": "117",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit%2027.mp3"
+  },
+  {
+    "id": "000065.mp3",
+    "artist": "nightstation",
+    "title": "rickwade",
+    "bpm": "125",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit%2028.mp3"
+  },
+  {
+    "id": "000066.mp3",
+    "artist": "octaveone",
+    "title": "nicolette",
+    "bpm": "123",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit%2029.mp3"
+  },
+  {
+    "id": "000067.mp3",
+    "artist": "octaveone",
+    "title": "blackwater",
+    "bpm": "125",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit%2030.mp3"
+  },
+  {
+    "id": "000068.mp3",
+    "artist": "octaveone",
+    "title": "empower",
+    "bpm": "132",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit%2031.mp3"
+  },
+  {
+    "id": "000069.mp3",
+    "artist": "omars",
+    "title": "setitout",
+    "bpm": "120",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit%2032.mp3"
+  },
+  {
+    "id": "000070.mp3",
+    "artist": "paperclippeople",
+    "title": "oscillator",
+    "bpm": "122",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit%2033.mp3"
+  },
+  {
+    "id": "000071.mp3",
+    "artist": "paperclippeople",
+    "title": "throw",
+    "bpm": "133",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit%2034.mp3"
+  },
+  {
+    "id": "000072.mp3",
+    "artist": "rhythimisrhythim",
+    "title": "nudephoto",
+    "bpm": "123",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit%2035.mp3"
+  },
+  {
+    "id": "000073.mp3",
+    "artist": "rhythmisrhythm",
+    "title": "stringsoflife",
+    "bpm": "122",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit%2036.mp3"
+  },
+  {
+    "id": "000074.mp3",
+    "artist": "roberthood",
+    "title": "thepace",
+    "bpm": "127",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit%2037.mp3"
+  },
+  {
+    "id": "000075.mp3",
+    "artist": "scan7",
+    "title": "blackmoonrising",
+    "bpm": "130",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit%2038.mp3"
+  },
+  {
+    "id": "000076.mp3",
+    "artist": "theoparrish",
+    "title": "fallingup",
+    "bpm": "118",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit%2039.mp3"
+  },
+  {
+    "id": "000077.mp3",
+    "artist": "theotherpeopleplace",
+    "title": "sorrowandacupofjoe",
+    "bpm": "116",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit%2040.mp3"
+  },
+  {
+    "id": "000078.mp3",
+    "artist": "transllusion",
+    "title": "dimensionalglide",
+    "bpm": "133",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit%2041.mp3"
+  },
+  {
+    "id": "000079.mp3",
+    "artist": "undergroundresistance",
+    "title": "hitechjazz",
+    "bpm": "127",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit%2042.mp3"
+  },
+  {
+    "id": "000080.mp3",
+    "artist": "undergroundresistance",
+    "title": "jupiterjazz",
+    "bpm": "125",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit%2043.mp3"
+  },
+  {
+    "id": "000081.mp3",
+    "artist": "undergroundresistance",
+    "title": "transition",
+    "bpm": "130",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit%2044.mp3"
+  },
+  {
+    "id": "000082.mp3",
+    "artist": "x101",
+    "title": "sonicdestroyer",
+    "bpm": "125",
+    "subgenre": "detroittechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/detroit%2045.mp3"
+  },
+  {
+    "id": "000083.mp3",
+    "artist": "deadbeat",
+    "title": "rootsandwire",
+    "bpm": "128",
+    "subgenre": "dub",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dub1.mp3"
+  },
+  {
+    "id": "000084.mp3",
+    "artist": "maurizio",
+    "title": "m5auntitled",
+    "bpm": "127",
+    "subgenre": "dub",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dub2.mp3"
+  },
+  {
+    "id": "000085.mp3",
+    "artist": "basicchannel",
+    "title": "quadrantdubi",
+    "bpm": "62",
+    "subgenre": "dub",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dub3.mp3"
+  },
+  {
+    "id": "000086.mp3",
+    "artist": "deepchord",
+    "title": "final",
+    "bpm": "125",
+    "subgenre": "dub",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dub4.mp3"
+  },
+  {
+    "id": "000087.mp3",
+    "artist": "nautical",
+    "title": "zone",
+    "bpm": "115",
+    "subgenre": "dub",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dub5.mp3"
+  },
+  {
+    "id": "000088.mp3",
+    "artist": "caterinabarbieri",
+    "title": "virgorebellionlucyremix",
+    "bpm": "130",
+    "subgenre": "dubtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dub1.mp3"
+  },
+  {
+    "id": "000089.mp3",
+    "artist": "rodmodell",
+    "title": "cloudover",
+    "bpm": "109",
+    "subgenre": "dubtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dub2.mp3"
+  },
+  {
+    "id": "000090.mp3",
+    "artist": "cv313",
+    "title": "beyondtheclouds",
+    "bpm": "104",
+    "subgenre": "dubtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dub3.mp3"
+  },
+  {
+    "id": "000091.mp3",
+    "artist": "cv313",
+    "title": "sailingstars",
+    "bpm": "123",
+    "subgenre": "dubtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dub4.mp3"
+  },
+  {
+    "id": "000092.mp3",
+    "artist": "deadbeat",
+    "title": "firstquarter",
+    "bpm": "120",
+    "subgenre": "dubtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dub5.mp3"
+  },
+  {
+    "id": "000093.mp3",
+    "artist": "deadbeat",
+    "title": "lazyjane",
+    "bpm": "135",
+    "subgenre": "dubtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dubtechno%206.mp3"
+  },
+  {
+    "id": "000094.mp3",
+    "artist": "deepchord",
+    "title": "foghotel",
+    "bpm": "127",
+    "subgenre": "dubtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dubtechno%207.mp3"
+  },
+  {
+    "id": "000095.mp3",
+    "artist": "deepchord",
+    "title": "neonandrain",
+    "bpm": "147",
+    "subgenre": "dubtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dubtechno%208.mp3"
+  },
+  {
+    "id": "000096.mp3",
+    "artist": "deltafunktionen",
+    "title": "nebula",
+    "bpm": "134",
+    "subgenre": "dubtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dubtechno%209.mp3"
+  },
+  {
+    "id": "000097.mp3",
+    "artist": "rhythmandsound",
+    "title": "distance",
+    "bpm": "128",
+    "subgenre": "dubtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dubtechno%2010.mp3"
+  },
+  {
+    "id": "000098.mp3",
+    "artist": "echospace",
+    "title": "burntsage",
+    "bpm": "123",
+    "subgenre": "dubtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dubtechno%2011.mp3"
+  },
+  {
+    "id": "000099.mp3",
+    "artist": "fluxion",
+    "title": "atlos",
+    "bpm": "130",
+    "subgenre": "dubtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dubtechno%2012.mp3"
+  },
+  {
+    "id": "000100.mp3",
+    "artist": "fluxion",
+    "title": "bipolardefect",
+    "bpm": "126",
+    "subgenre": "dubtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dubtechno%2013.mp3"
+  },
+  {
+    "id": "000101.mp3",
+    "artist": "gas",
+    "title": "konigsforst5",
+    "bpm": "124",
+    "subgenre": "dubtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dubtechno%2014.mp3"
+  },
+  {
+    "id": "000102.mp3",
+    "artist": "gas",
+    "title": "zauberberg2",
+    "bpm": "124",
+    "subgenre": "dubtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dubtechno%2015.mp3"
+  },
+  {
+    "id": "000103.mp3",
+    "artist": "gas",
+    "title": "zauberberg3",
+    "bpm": "124",
+    "subgenre": "dubtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dubtechno%2016.mp3"
+  },
+  {
+    "id": "000104.mp3",
+    "artist": "rodmodell",
+    "title": "hotelchezmoi",
+    "bpm": "109",
+    "subgenre": "dubtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dubtechno%2017.mp3"
+  },
+  {
+    "id": "000105.mp3",
+    "artist": "imax",
+    "title": "brushpark",
+    "bpm": "130",
+    "subgenre": "dubtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dubtechno%2018.mp3"
+  },
+  {
+    "id": "000106.mp3",
+    "artist": "voicesfromthelake",
+    "title": "ingiova",
+    "bpm": "100",
+    "subgenre": "dubtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dubtechno%2019.mp3"
+  },
+  {
+    "id": "000107.mp3",
+    "artist": "monolake",
+    "title": "indigo",
+    "bpm": "112",
+    "subgenre": "dubtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dubtechno%2020.mp3"
+  },
+  {
+    "id": "000108.mp3",
+    "artist": "intrusion",
+    "title": "tswanadub",
+    "bpm": "103",
+    "subgenre": "dubtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dubtechno%2021.mp3"
+  },
+  {
+    "id": "000109.mp3",
+    "artist": "monolake",
+    "title": "ionized",
+    "bpm": "133",
+    "subgenre": "dubtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dubtechno%2022.mp3"
+  },
+  {
+    "id": "000110.mp3",
+    "artist": "kerrichandler",
+    "title": "nightmoodsep",
+    "bpm": "127",
+    "subgenre": "dubtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dubtechno%2023.mp3"
+  },
+  {
+    "id": "000111.mp3",
+    "artist": "rhythmandsound",
+    "title": "kinginmyempire",
+    "bpm": "120",
+    "subgenre": "dubtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dubtechno%2024.mp3"
+  },
+  {
+    "id": "000112.mp3",
+    "artist": "vainqueur",
+    "title": "lyotmauriziomix",
+    "bpm": "128",
+    "subgenre": "dubtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dubtechno%2025.mp3"
+  },
+  {
+    "id": "000113.mp3",
+    "artist": "model500",
+    "title": "starlightechospacedub",
+    "bpm": "125",
+    "subgenre": "dubtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dubtechno%2026.mp3"
+  },
+  {
+    "id": "000114.mp3",
+    "artist": "porterricks",
+    "title": "nauticaldub",
+    "bpm": "132",
+    "subgenre": "dubtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dubtechno%2027.mp3"
+  },
+  {
+    "id": "000115.mp3",
+    "artist": "basicchannel",
+    "title": "octagon",
+    "bpm": "62",
+    "subgenre": "dubtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dubtechno%2028.mp3"
+  },
+  {
+    "id": "000116.mp3",
+    "artist": "basicchannel",
+    "title": "phylypstraki",
+    "bpm": "126",
+    "subgenre": "dubtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dubtechno%2029.mp3"
+  },
+  {
+    "id": "000117.mp3",
+    "artist": "porterricks",
+    "title": "portgentil",
+    "bpm": "122",
+    "subgenre": "dubtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dubtechno%2030.mp3"
+  },
+  {
+    "id": "000118.mp3",
+    "artist": "quantec",
+    "title": "absolutelevel",
+    "bpm": "120",
+    "subgenre": "dubtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dubtechno%2031.mp3"
+  },
+  {
+    "id": "000119.mp3",
+    "artist": "stevehitchell",
+    "title": "intrusionreflectioni",
+    "bpm": "115",
+    "subgenre": "dubtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dubtechno%2032.mp3"
+  },
+  {
+    "id": "000120.mp3",
+    "artist": "rodmodell",
+    "title": "temple",
+    "bpm": "105",
+    "subgenre": "dubtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dubtechno%2033.mp3"
+  },
+  {
+    "id": "000121.mp3",
+    "artist": "rhythmandsound",
+    "title": "rolloffs",
+    "bpm": "117",
+    "subgenre": "dubtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dubtechno%2034.mp3"
+  },
+  {
+    "id": "000122.mp3",
+    "artist": "yagya",
+    "title": "sleepygirl1",
+    "bpm": "130",
+    "subgenre": "dubtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dubtechno%2035.mp3"
+  },
+  {
+    "id": "000123.mp3",
+    "artist": "yagya",
+    "title": "sleepygirl2",
+    "bpm": "132",
+    "subgenre": "dubtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dubtechno%2036.mp3"
+  },
+  {
+    "id": "000124.mp3",
+    "artist": "yagya",
+    "title": "sleepygirl3",
+    "bpm": "128",
+    "subgenre": "dubtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dubtechno%2037.mp3"
+  },
+  {
+    "id": "000125.mp3",
+    "artist": "yagya",
+    "title": "sleepygirl4",
+    "bpm": "125",
+    "subgenre": "dubtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dubtechno%2038.mp3"
+  },
+  {
+    "id": "000126.mp3",
+    "artist": "morphosis",
+    "title": "toofar",
+    "bpm": "117",
+    "subgenre": "dubtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dubtechno%2039.mp3"
+  },
+  {
+    "id": "000127.mp3",
+    "artist": "vladislavdelay",
+    "title": "anima",
+    "bpm": "127",
+    "subgenre": "dubtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/dubtechno%2040.mp3"
+  },
+  {
+    "id": "000128.mp3",
+    "artist": "callmesleeper",
+    "title": "redrave",
+    "bpm": "126",
+    "subgenre": "ebmdark",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ebmdark1.mp3"
+  },
+  {
+    "id": "000129.mp3",
+    "artist": "limboslice",
+    "title": "fightorflight",
+    "bpm": "126",
+    "subgenre": "ebmdark",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ebmdark2.mp3"
+  },
+  {
+    "id": "000130.mp3",
+    "artist": "juliabondar",
+    "title": "talkdirtytome",
+    "bpm": "127",
+    "subgenre": "ebmdark",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ebmdark3.mp3"
+  },
+  {
+    "id": "000131.mp3",
+    "artist": "castroe",
+    "title": "lockandload",
+    "bpm": "132",
+    "subgenre": "ebmdark",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ebmdark4.mp3"
+  },
+  {
+    "id": "000132.mp3",
+    "artist": "terencefixmer",
+    "title": "shesaiddestroy",
+    "bpm": "130",
+    "subgenre": "ebmdark",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ebmdark5.mp3"
+  },
+  {
+    "id": "000133.mp3",
+    "artist": "theinvinciblespirit",
+    "title": "push",
+    "bpm": "120",
+    "subgenre": "ebmdark",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ebmdark6.mp3"
+  },
+  {
+    "id": "000134.mp3",
+    "artist": "daf",
+    "title": "dermussolini",
+    "bpm": "129",
+    "subgenre": "ebmdark",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ebmdark7.mp3"
+  },
+  {
+    "id": "000135.mp3",
+    "artist": "front242",
+    "title": "headhunter",
+    "bpm": "124",
+    "subgenre": "ebmdark",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ebmdark8.mp3"
+  },
+  {
+    "id": "000136.mp3",
+    "artist": "boyharsher",
+    "title": "pain",
+    "bpm": "115",
+    "subgenre": "ebmdark",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ebmdark9.mp3"
+  },
+  {
+    "id": "000137.mp3",
+    "artist": "schwefelgelb",
+    "title": "esziehtmich",
+    "bpm": "139",
+    "subgenre": "ebmdark",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ebmdark10.mp3"
+  },
+  {
+    "id": "000138.mp3",
+    "artist": "phasefatale",
+    "title": "reversefall",
+    "bpm": "132",
+    "subgenre": "ebmdark",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ebmdark11.mp3"
+  },
+  {
+    "id": "000139.mp3",
+    "artist": "silentservant",
+    "title": "invocationoflust",
+    "bpm": "124",
+    "subgenre": "ebmdark",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ebmdark12.mp3"
+  },
+  {
+    "id": "000140.mp3",
+    "artist": "orphx",
+    "title": "radiotherapy",
+    "bpm": "130",
+    "subgenre": "ebmdark",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ebmdark13.mp3"
+  },
+  {
+    "id": "000141.mp3",
+    "artist": "krisbaha",
+    "title": "intothedark",
+    "bpm": "122",
+    "subgenre": "ebmdark",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ebmdark14.mp3"
+  },
+  {
+    "id": "000142.mp3",
+    "artist": "ihatemodels",
+    "title": "daydream",
+    "bpm": "138",
+    "subgenre": "ebmdark",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ebmdark15.mp3"
+  },
+  {
+    "id": "000143.mp3",
+    "artist": "ihatemodels",
+    "title": "cyanuredance",
+    "bpm": "142",
+    "subgenre": "ebmdark",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ebmdark16.mp3"
+  },
+  {
+    "id": "000144.mp3",
+    "artist": "snts",
+    "title": "theunfinished",
+    "bpm": "128",
+    "subgenre": "ebmdark",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ebmdark17.mp3"
+  },
+  {
+    "id": "000145.mp3",
+    "artist": "oake",
+    "title": "auferstehung",
+    "bpm": "122",
+    "subgenre": "ebmdark",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ebmdark18.mp3"
+  },
+  {
+    "id": "000146.mp3",
+    "artist": "codexempire",
+    "title": "silex",
+    "bpm": "138",
+    "subgenre": "ebmdark",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ebmdark19.mp3"
+  },
+  {
+    "id": "000147.mp3",
+    "artist": "orphx",
+    "title": "severthesignal",
+    "bpm": "134",
+    "subgenre": "ebmdark",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ebmdark20.mp3"
+  },
+  {
+    "id": "000148.mp3",
+    "artist": "daxj",
+    "title": "escapethesystem",
+    "bpm": "138",
+    "subgenre": "ebmdark",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ebmdark21.mp3"
+  },
+  {
+    "id": "000149.mp3",
+    "artist": "daxj",
+    "title": "reignofterror",
+    "bpm": "140",
+    "subgenre": "ebmdark",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ebmdark22.mp3"
+  },
+  {
+    "id": "000150.mp3",
+    "artist": "blushresponse",
+    "title": "voidin",
+    "bpm": "130",
+    "subgenre": "ebmdark",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ebmdark23.mp3"
+  },
+  {
+    "id": "000151.mp3",
+    "artist": "umwelt",
+    "title": "daysofdissent",
+    "bpm": "133",
+    "subgenre": "ebmdark",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ebmdark24.mp3"
+  },
+  {
+    "id": "000152.mp3",
+    "artist": "nitzerebb",
+    "title": "joininthechant",
+    "bpm": "125",
+    "subgenre": "ebmdark",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ebmdark25.mp3"
+  },
+  {
+    "id": "000153.mp3",
+    "artist": "fixmermccarthy",
+    "title": "freefall",
+    "bpm": "133",
+    "subgenre": "ebmdark",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ebmdark26.mp3"
+  },
+  {
+    "id": "000154.mp3",
+    "artist": "helenahauff",
+    "title": "spiralsofsmokedriftingfrombuildings",
+    "bpm": "138",
+    "subgenre": "ebmdark",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ebmdark27.mp3"
+  },
+  {
+    "id": "000155.mp3",
+    "artist": "scalameriya",
+    "title": "spirewardenarcanegate",
+    "bpm": "144",
+    "subgenre": "ebmdark",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ebmdark28.mp3"
+  },
+  {
+    "id": "000156.mp3",
+    "artist": "paulatemple",
+    "title": "gegen",
+    "bpm": "138",
+    "subgenre": "ebmdark",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ebmdark29.mp3"
+  },
+  {
+    "id": "000157.mp3",
+    "artist": "perc",
+    "title": "lookwhatyourlovehastodome",
+    "bpm": "136",
+    "subgenre": "ebmdark",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ebmdark30.mp3"
+  },
+  {
+    "id": "000158.mp3",
+    "artist": "naajet",
+    "title": "icanbeanything",
+    "bpm": "140",
+    "subgenre": "ebmdark",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ebmdark31.mp3"
+  },
+  {
+    "id": "000159.mp3",
+    "artist": "regal",
+    "title": "rememberwhyoustarted",
+    "bpm": "133",
+    "subgenre": "ebmdark",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ebmdark32.mp3"
+  },
+  {
+    "id": "000160.mp3",
+    "artist": "vtss",
+    "title": "atlantyda",
+    "bpm": "132",
+    "subgenre": "ebmdark",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ebmdark33.mp3"
+  },
+  {
+    "id": "000161.mp3",
+    "artist": "spazz",
+    "title": "oceansreflections",
+    "bpm": "132",
+    "subgenre": "ebmdark",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ebmdark34.mp3"
+  },
+  {
+    "id": "000162.mp3",
+    "artist": "berghainost",
+    "title": "vrilanimamundi",
+    "bpm": "128",
+    "subgenre": "ebmdark",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ebmdark35.mp3"
+  },
+  {
+    "id": "000163.mp3",
+    "artist": "thomaspheckmann",
+    "title": "tanzmaschine",
+    "bpm": "137",
+    "subgenre": "ebmdark",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ebmdark36.mp3"
+  },
+  {
+    "id": "000164.mp3",
+    "artist": "castroe",
+    "title": "machinery",
+    "bpm": "135",
+    "subgenre": "ebmdark",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ebmdark37.mp3"
+  },
+  {
+    "id": "000165.mp3",
+    "artist": "ghostinthemachine",
+    "title": "thedayafter",
+    "bpm": "145",
+    "subgenre": "ebmdark",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ebmdark38.mp3"
+  },
+  {
+    "id": "000166.mp3",
+    "artist": "daftpunk",
+    "title": "dafunk",
+    "bpm": "111",
+    "subgenre": "housefunk",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/housefunk1.mp3"
+  },
+  {
+    "id": "000167.mp3",
+    "artist": "cassius",
+    "title": "1999",
+    "bpm": "127",
+    "subgenre": "housefunk",
+    "audio_url": null
+  },
+  {
+    "id": "000168.mp3",
+    "artist": "modjo",
+    "title": "ladyhearmetonight",
+    "bpm": "126",
+    "subgenre": "housefunk",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/housefunk3.mp3"
+  },
+  {
+    "id": "000169.mp3",
+    "artist": "stardust",
+    "title": "musicsoundsbetterwithyou",
+    "bpm": "124",
+    "subgenre": "housefunk",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/housefunk4.mp3"
+  },
+  {
+    "id": "000170.mp3",
+    "artist": "alanbraxeandfredfalke",
+    "title": "intro",
+    "bpm": "124",
+    "subgenre": "housefunk",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/housefunk5.mp3"
+  },
+  {
+    "id": "000171.mp3",
+    "artist": "bellaire",
+    "title": "theriff",
+    "bpm": "125",
+    "subgenre": "housefunk",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/housefunk6.mp3"
+  },
+  {
+    "id": "000172.mp3",
+    "artist": "justice",
+    "title": "genesis",
+    "bpm": "118",
+    "subgenre": "housefunck",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/housefunk1.mp3"
+  },
+  {
+    "id": "000173.mp3",
+    "artist": "justice",
+    "title": "dance",
+    "bpm": "115",
+    "subgenre": "housefunck",
+    "audio_url": null
+  },
+  {
+    "id": "000174.mp3",
+    "artist": "etiennedecrecy",
+    "title": "prixchoc",
+    "bpm": "124",
+    "subgenre": "housefunck",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/housefunk3.mp3"
+  },
+  {
+    "id": "000175.mp3",
+    "artist": "vitalic",
+    "title": "poisonlips",
+    "bpm": "128",
+    "subgenre": "housefunck",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/housefunk4.mp3"
+  },
+  {
+    "id": "000176.mp3",
+    "artist": "thesupermenlovers",
+    "title": "starlight",
+    "bpm": "120",
+    "subgenre": "housefunck",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/housefunk5.mp3"
+  },
+  {
+    "id": "000177.mp3",
+    "artist": "lifelike",
+    "title": "soelectric",
+    "bpm": "123",
+    "subgenre": "housefunck",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/housefunk6.mp3"
+  },
+  {
+    "id": "000178.mp3",
+    "artist": "breakbot",
+    "title": "babyimyours",
+    "bpm": "115",
+    "subgenre": "housefunck",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/housefunk7.mp3"
+  },
+  {
+    "id": "000179.mp3",
+    "artist": "sebastian",
+    "title": "embody",
+    "bpm": "120",
+    "subgenre": "housefunck",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/housefunck8.mp3"
+  },
+  {
+    "id": "000180.mp3",
+    "artist": "kavinsky",
+    "title": "nightcall",
+    "bpm": "108",
+    "subgenre": "housefunck",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/housefunck9.mp3"
+  },
+  {
+    "id": "000181.mp3",
+    "artist": "busyp",
+    "title": "genie",
+    "bpm": "122",
+    "subgenre": "housefunck",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/housefunck10.mp3"
+  },
+  {
+    "id": "000182.mp3",
+    "artist": "m83",
+    "title": "midnightcityericprydzremix",
+    "bpm": "128",
+    "subgenre": "housefunck",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/housefunck11.mp3"
+  },
+  {
+    "id": "000183.mp3",
+    "artist": "fredfalke",
+    "title": "808pmatthebeach",
+    "bpm": "124",
+    "subgenre": "housefunck",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/housefunck12.mp3"
+  },
+  {
+    "id": "000184.mp3",
+    "artist": "yuksek",
+    "title": "tonight",
+    "bpm": "119",
+    "subgenre": "housefunck",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/housefunck13.mp3"
+  },
+  {
+    "id": "000185.mp3",
+    "artist": "phoenix",
+    "title": "ifieverfeelbetterbuffetlibreremix",
+    "bpm": "122",
+    "subgenre": "housefunck",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/housefunck14.mp3"
+  },
+  {
+    "id": "000186.mp3",
+    "artist": "chromeo",
+    "title": "fancyfootwork",
+    "bpm": "120",
+    "subgenre": "housefunck",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/housefunck15.mp3"
+  },
+  {
+    "id": "000187.mp3",
+    "artist": "soulwax",
+    "title": "nyexcuse",
+    "bpm": "125",
+    "subgenre": "housefunck",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/housefunck16.mp3"
+  },
+  {
+    "id": "000188.mp3",
+    "artist": "goose",
+    "title": "synrise",
+    "bpm": "123",
+    "subgenre": "housefunck",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/housefunck17.mp3"
+  },
+  {
+    "id": "000189.mp3",
+    "artist": "aeroplane",
+    "title": "wecantfly",
+    "bpm": "118",
+    "subgenre": "housefunck",
+    "audio_url": null
+  },
+  {
+    "id": "000190.mp3",
+    "artist": "alanbraxe",
+    "title": "palladium",
+    "bpm": "125",
+    "subgenre": "housefunck",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/housefunck19.mp3"
+  },
+  {
+    "id": "000191.mp3",
+    "artist": "louislaroche",
+    "title": "bebrave",
+    "bpm": "118",
+    "subgenre": "housefunck",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/housefunck20.mp3"
+  },
+  {
+    "id": "000192.mp3",
+    "artist": "teed",
+    "title": "householdgoods",
+    "bpm": "122",
+    "subgenre": "housefunck",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/housefunck21.mp3"
+  },
+  {
+    "id": "000193.mp3",
+    "artist": "leknightclub",
+    "title": "boogieshell",
+    "bpm": "124",
+    "subgenre": "housefunck",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/housefunck22.mp3"
+  },
+  {
+    "id": "000194.mp3",
+    "artist": "djfalcon",
+    "title": "honeymoon",
+    "bpm": "125",
+    "subgenre": "housefunck",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/housefunck23.mp3"
+  },
+  {
+    "id": "000195.mp3",
+    "artist": "mylo",
+    "title": "dropthepressure",
+    "bpm": "123",
+    "subgenre": "housefunck",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/housefunck24.mp3"
+  },
+  {
+    "id": "000196.mp3",
+    "artist": "toddterje",
+    "title": "inspectornorse",
+    "bpm": "120",
+    "subgenre": "housefunck",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/housefunck25.mp3"
+  },
+  {
+    "id": "000197.mp3",
+    "artist": "purplediscomachine",
+    "title": "dished",
+    "bpm": "122",
+    "subgenre": "housefunck",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/housefunck26.mp3"
+  },
+  {
+    "id": "000198.mp3",
+    "artist": "claptone",
+    "title": "noeyes",
+    "bpm": "120",
+    "subgenre": "housefunck",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/housefunck27.mp3"
+  },
+  {
+    "id": "000199.mp3",
+    "artist": "fatboyslim",
+    "title": "righthererightnow",
+    "bpm": "125",
+    "subgenre": "housefunck",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/housefunck28.mp3"
+  },
+  {
+    "id": "000200.mp3",
+    "artist": "armandvanhelden",
+    "title": "youdontknowme",
+    "bpm": "124",
+    "subgenre": "housefunck",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/housefunck29.mp3"
+  },
+  {
+    "id": "000201.mp3",
+    "artist": "stardust",
+    "title": "themusicsoundsbetterwithyouextended",
+    "bpm": "121",
+    "subgenre": "housefunck",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/housefunck30.mp3"
+  },
+  {
+    "id": "000202.mp3",
+    "artist": "modjo",
+    "title": "chillin",
+    "bpm": "123",
+    "subgenre": "housefunck",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/housefunck31.mp3"
+  },
+  {
+    "id": "000203.mp3",
+    "artist": "martinsolveig",
+    "title": "rockingmusic",
+    "bpm": "124",
+    "subgenre": "housefunck",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/housefunck32.mp3"
+  },
+  {
+    "id": "000204.mp3",
+    "artist": "daftpunk",
+    "title": "digitallove",
+    "bpm": "123",
+    "subgenre": "housefunck",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/housefunck33.mp3"
+  },
+  {
+    "id": "000205.mp3",
+    "artist": "cassius",
+    "title": "thesoundofviolence",
+    "bpm": "124",
+    "subgenre": "housefunck",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/housefunck34.mp3"
+  },
+  {
+    "id": "000206.mp3",
+    "artist": "bobsinclar",
+    "title": "saveoursoul",
+    "bpm": "124",
+    "subgenre": "housefunck",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/housefunck35.mp3"
+  },
+  {
+    "id": "000207.mp3",
+    "artist": "etiennedecrecy",
+    "title": "amiwrong",
+    "bpm": "123",
+    "subgenre": "housefunck",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/housefunck36.mp3"
+  },
+  {
+    "id": "000208.mp3",
+    "artist": "romanthony",
+    "title": "holdon",
+    "bpm": "122",
+    "subgenre": "housefunck",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/housefunck37.mp3"
+  },
+  {
+    "id": "000209.mp3",
+    "artist": "alexgopher",
+    "title": "thechild",
+    "bpm": "118",
+    "subgenre": "housefunck",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/housefunck38.mp3"
+  },
+  {
+    "id": "000210.mp3",
+    "artist": "aphextwin",
+    "title": "xtal",
+    "bpm": "115",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm1.mp3"
+  },
+  {
+    "id": "000211.mp3",
+    "artist": "autechre",
+    "title": "etow",
+    "bpm": "130",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm2.mp3"
+  },
+  {
+    "id": "000212.mp3",
+    "artist": "mziq",
+    "title": "hastyboomalert",
+    "bpm": "94",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm3.mp3"
+  },
+  {
+    "id": "000213.mp3",
+    "artist": "clark",
+    "title": "herzog",
+    "bpm": "180",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm4.mp3"
+  },
+  {
+    "id": "000214.mp3",
+    "artist": "boardsofcanada",
+    "title": "roygbiv",
+    "bpm": "84",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm5.mp3"
+  },
+  {
+    "id": "000215.mp3",
+    "artist": "squarepusher",
+    "title": "myredhotcar",
+    "bpm": "142",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm6.mp3"
+  },
+  {
+    "id": "000216.mp3",
+    "artist": "venetiansnares",
+    "title": "szamarmadar",
+    "bpm": "174",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm7.mp3"
+  },
+  {
+    "id": "000217.mp3",
+    "artist": "muziq",
+    "title": "phiesope",
+    "bpm": "93",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm%208.mp3"
+  },
+  {
+    "id": "000218.mp3",
+    "artist": "aphextwin",
+    "title": "polynomialc",
+    "bpm": "72",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm%209.mp3"
+  },
+  {
+    "id": "000219.mp3",
+    "artist": "aphextwin",
+    "title": "vordhosbn",
+    "bpm": "85",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm%2010.mp3"
+  },
+  {
+    "id": "000220.mp3",
+    "artist": "aphextwin",
+    "title": "iccthedral",
+    "bpm": "142",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm%2011.mp3"
+  },
+  {
+    "id": "000221.mp3",
+    "artist": "aphextwin",
+    "title": "mtsaintmichelsaintmichaelsmount",
+    "bpm": "100",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm%2012.mp3"
+  },
+  {
+    "id": "000222.mp3",
+    "artist": "aphextwin",
+    "title": "4",
+    "bpm": "83",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm%2013.mp3"
+  },
+  {
+    "id": "000223.mp3",
+    "artist": "autechre",
+    "title": "dropp",
+    "bpm": "112",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm%2014.mp3"
+  },
+  {
+    "id": "000224.mp3",
+    "artist": "autechre",
+    "title": "flutter",
+    "bpm": "76",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm%2015.mp3"
+  },
+  {
+    "id": "000225.mp3",
+    "artist": "autechre",
+    "title": "gantzgraf",
+    "bpm": "61",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm%2016.mp3"
+  },
+  {
+    "id": "000226.mp3",
+    "artist": "autechre",
+    "title": "rae",
+    "bpm": "114",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm%2017.mp3"
+  },
+  {
+    "id": "000227.mp3",
+    "artist": "autechre",
+    "title": "vletrmx",
+    "bpm": "100",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm%2018.mp3"
+  },
+  {
+    "id": "000228.mp3",
+    "artist": "boardsofcanada",
+    "title": "chromakeydreamcoat",
+    "bpm": "96",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm%2019.mp3"
+  },
+  {
+    "id": "000229.mp3",
+    "artist": "boardsofcanada",
+    "title": "geogaddi",
+    "bpm": "100",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm%2020.mp3"
+  },
+  {
+    "id": "000230.mp3",
+    "artist": "boardsofcanada",
+    "title": "oscarseethroughredeye",
+    "bpm": "89",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm%2021.mp3"
+  },
+  {
+    "id": "000231.mp3",
+    "artist": "boardsofcanada",
+    "title": "roygbiv",
+    "bpm": "84",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm%2022.mp3"
+  },
+  {
+    "id": "000232.mp3",
+    "artist": "boardsofcanada",
+    "title": "telephasicworkshop",
+    "bpm": "100",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm%2023.mp3"
+  },
+  {
+    "id": "000233.mp3",
+    "artist": "clark",
+    "title": "herzog",
+    "bpm": "90",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm%2024.mp3"
+  },
+  {
+    "id": "000234.mp3",
+    "artist": "clark",
+    "title": "sunsoftemper",
+    "bpm": "121",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm%2025.mp3"
+  },
+  {
+    "id": "000235.mp3",
+    "artist": "clark",
+    "title": "ted",
+    "bpm": "106",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm%2026.mp3"
+  },
+  {
+    "id": "000236.mp3",
+    "artist": "clark",
+    "title": "winterlinn",
+    "bpm": "90",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm%2027.mp3"
+  },
+  {
+    "id": "000237.mp3",
+    "artist": "clark",
+    "title": "banjo",
+    "bpm": "126",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm%2028.mp3"
+  },
+  {
+    "id": "000238.mp3",
+    "artist": "muziq",
+    "title": "thefear",
+    "bpm": "138",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm%2029.mp3"
+  },
+  {
+    "id": "000239.mp3",
+    "artist": "muziq",
+    "title": "braceyourselfjason",
+    "bpm": "73",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm%2030.mp3"
+  },
+  {
+    "id": "000240.mp3",
+    "artist": "muziq",
+    "title": "hastyboomalert",
+    "bpm": "94",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm%2031.mp3"
+  },
+  {
+    "id": "000241.mp3",
+    "artist": "muziq",
+    "title": "phiesope",
+    "bpm": "93",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm%2032.mp3"
+  },
+  {
+    "id": "000242.mp3",
+    "artist": "plaid",
+    "title": "squance",
+    "bpm": "128",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm%2033.mp3"
+  },
+  {
+    "id": "000243.mp3",
+    "artist": "plaid",
+    "title": "domatter",
+    "bpm": "100",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm%2034.mp3"
+  },
+  {
+    "id": "000244.mp3",
+    "artist": "plaid",
+    "title": "eyen",
+    "bpm": "121",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm%2035.mp3"
+  },
+  {
+    "id": "000245.mp3",
+    "artist": "plaid",
+    "title": "hawkmoth",
+    "bpm": "95",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm%2036.mp3"
+  },
+  {
+    "id": "000246.mp3",
+    "artist": "plaid",
+    "title": "ralome",
+    "bpm": "108",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm%2037.mp3"
+  },
+  {
+    "id": "000247.mp3",
+    "artist": "squarepusher",
+    "title": "doyouknowsquarepusher",
+    "bpm": "80",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm%2038.mp3"
+  },
+  {
+    "id": "000248.mp3",
+    "artist": "squarepusher",
+    "title": "myredhotcar",
+    "bpm": "142",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm%2039.mp3"
+  },
+  {
+    "id": "000249.mp3",
+    "artist": "squarepusher",
+    "title": "squarepushertheme",
+    "bpm": "83",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm%2040.mp3"
+  },
+  {
+    "id": "000250.mp3",
+    "artist": "squarepusher",
+    "title": "tundra",
+    "bpm": "84",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm%2041.mp3"
+  },
+  {
+    "id": "000251.mp3",
+    "artist": "squarepusher",
+    "title": "tommib",
+    "bpm": "90",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm%2042.mp3"
+  },
+  {
+    "id": "000252.mp3",
+    "artist": "timhecker",
+    "title": "virginalii",
+    "bpm": "119",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm%2043.mp3"
+  },
+  {
+    "id": "000253.mp3",
+    "artist": "venetiansnares",
+    "title": "einsteinrosenbridge",
+    "bpm": "83",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm%2044.mp3"
+  },
+  {
+    "id": "000254.mp3",
+    "artist": "venetiansnares",
+    "title": "hajnal",
+    "bpm": "86",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm%2045.mp3"
+  },
+  {
+    "id": "000255.mp3",
+    "artist": "venetiansnares",
+    "title": "ongyilkosvasarnap",
+    "bpm": "72",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm%2046.mp3"
+  },
+  {
+    "id": "000256.mp3",
+    "artist": "venetiansnares",
+    "title": "pwntendo",
+    "bpm": "99",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm%2047.mp3"
+  },
+  {
+    "id": "000257.mp3",
+    "artist": "venetiansnares",
+    "title": "szamarmadar",
+    "bpm": "88",
+    "subgenre": "idm",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/idm%2048.mp3"
+  },
+  {
+    "id": "000258.mp3",
+    "artist": "paulatemple",
+    "title": "colonized",
+    "bpm": "130",
+    "subgenre": "industriel",
+    "audio_url": null
+  },
+  {
+    "id": "000259.mp3",
+    "artist": "paulatemple",
+    "title": "deathvox",
+    "bpm": "130",
+    "subgenre": "industriel",
+    "audio_url": null
+  },
+  {
+    "id": "000260.mp3",
+    "artist": "perc",
+    "title": "lookwhatyourlovehasdonetome",
+    "bpm": "128",
+    "subgenre": "industriel",
+    "audio_url": null
+  },
+  {
+    "id": "000261.mp3",
+    "artist": "orphx",
+    "title": "firstlight",
+    "bpm": "130",
+    "subgenre": "industriel",
+    "audio_url": null
+  },
+  {
+    "id": "000262.mp3",
+    "artist": "blawan",
+    "title": "whytheyhidetheirbodiesundermygarage",
+    "bpm": "128",
+    "subgenre": "industriel",
+    "audio_url": null
+  },
+  {
+    "id": "000263.mp3",
+    "artist": "adamx",
+    "title": "irreformable",
+    "bpm": "133",
+    "subgenre": "industriel",
+    "audio_url": null
+  },
+  {
+    "id": "000264.mp3",
+    "artist": "ancientmethods",
+    "title": "knightsandbishops",
+    "bpm": "139",
+    "subgenre": "industrialtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/industrialtechno1.mp3"
+  },
+  {
+    "id": "000265.mp3",
+    "artist": "vaticanshadow",
+    "title": "cairoisahauntedcity",
+    "bpm": "70",
+    "subgenre": "industrialtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/industrialtechno2.mp3"
+  },
+  {
+    "id": "000266.mp3",
+    "artist": "surgeon",
+    "title": "thecrawlingfrogistornandsmiles",
+    "bpm": "130",
+    "subgenre": "industrialtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/industrialtechno3.mp3"
+  },
+  {
+    "id": "000267.mp3",
+    "artist": "perc",
+    "title": "lookwhatyourlovehasdonetome",
+    "bpm": "128",
+    "subgenre": "industrialtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/industrialtechno4.mp3"
+  },
+  {
+    "id": "000268.mp3",
+    "artist": "orphx",
+    "title": "whatwillburn",
+    "bpm": "130",
+    "subgenre": "industrialtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/industrialtechno5.mp3"
+  },
+  {
+    "id": "000269.mp3",
+    "artist": "adamx",
+    "title": "secondmission",
+    "bpm": "136",
+    "subgenre": "industrialtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/industrialtechno6.mp3"
+  },
+  {
+    "id": "000270.mp3",
+    "artist": "adamx",
+    "title": "medialies",
+    "bpm": "129",
+    "subgenre": "industrialtechno",
+    "audio_url": null
+  },
+  {
+    "id": "000271.mp3",
+    "artist": "terencefixmer",
+    "title": "psychik",
+    "bpm": "126",
+    "subgenre": "industrialtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/industrialtechno%208.mp3"
+  },
+  {
+    "id": "000272.mp3",
+    "artist": "monolith",
+    "title": "discobuddha",
+    "bpm": "125",
+    "subgenre": "industrialtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/industrialtechno%209.mp3"
+  },
+  {
+    "id": "000273.mp3",
+    "artist": "blushresponse",
+    "title": "bodyarchitect",
+    "bpm": "126",
+    "subgenre": "industrialtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/industrialtechno%2010.mp3"
+  },
+  {
+    "id": "000274.mp3",
+    "artist": "anfs",
+    "title": "ground",
+    "bpm": "63",
+    "subgenre": "industrialtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/industrialtechno%2011.mp3"
+  },
+  {
+    "id": "000275.mp3",
+    "artist": "reeko",
+    "title": "carneydemonio",
+    "bpm": "64",
+    "subgenre": "industrialtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/industrialtechno%2012.mp3"
+  },
+  {
+    "id": "000276.mp3",
+    "artist": "lorn",
+    "title": "acidrain(industrialmix)",
+    "bpm": "112",
+    "subgenre": "industrialtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/industrialtechno%2013.mp3"
+  },
+  {
+    "id": "000277.mp3",
+    "artist": "ihatemodels",
+    "title": "daydream",
+    "bpm": "136",
+    "subgenre": "industrialtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/industrialtechno%2014.mp3"
+  },
+  {
+    "id": "000278.mp3",
+    "artist": "sosgunverryberg",
+    "title": "palaceliketimescaleofblack",
+    "bpm": "132",
+    "subgenre": "industrialtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/industrialtechno%2015.mp3"
+  },
+  {
+    "id": "000279.mp3",
+    "artist": "dasharush",
+    "title": "outerspace",
+    "bpm": "132",
+    "subgenre": "industrialtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/industrialtechno%2016.mp3"
+  },
+  {
+    "id": "000280.mp3",
+    "artist": "ancientmethodsandcindytalk",
+    "title": "moonset",
+    "bpm": "128",
+    "subgenre": "industrialtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/industrialtechno%2017.mp3"
+  },
+  {
+    "id": "000281.mp3",
+    "artist": "snts",
+    "title": "beyondhvmans",
+    "bpm": "135",
+    "subgenre": "industrialtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/industrialtechno%2018.mp3"
+  },
+  {
+    "id": "000282.mp3",
+    "artist": "killawatt",
+    "title": "tantra",
+    "bpm": "130",
+    "subgenre": "industrialtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/industrialtechno%2019.mp3"
+  },
+  {
+    "id": "000283.mp3",
+    "artist": "paulatemple",
+    "title": "gegen",
+    "bpm": "130",
+    "subgenre": "industrialtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/industrialtechno%2020.mp3"
+  },
+  {
+    "id": "000284.mp3",
+    "artist": "vtss",
+    "title": "atlantyda",
+    "bpm": "70",
+    "subgenre": "industrialtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/industrialtechno%2021.mp3"
+  },
+  {
+    "id": "000285.mp3",
+    "artist": "daxj",
+    "title": "reignofterror",
+    "bpm": "132",
+    "subgenre": "industrialtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/industrialtechno%2022.mp3"
+  },
+  {
+    "id": "000286.mp3",
+    "artist": "tommyfourseven",
+    "title": "talus",
+    "bpm": "132",
+    "subgenre": "industrialtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/industrialtechno%2023.mp3"
+  },
+  {
+    "id": "000287.mp3",
+    "artist": "lucy",
+    "title": "finnegan",
+    "bpm": "125",
+    "subgenre": "industrialtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/industrialtechno%2024.mp3"
+  },
+  {
+    "id": "000288.mp3",
+    "artist": "planetaryassaultsystems",
+    "title": "ripthecut",
+    "bpm": "130",
+    "subgenre": "industrialtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/industrialtechno%2025.mp3"
+  },
+  {
+    "id": "000289.mp3",
+    "artist": "kobosil",
+    "title": "derange",
+    "bpm": "135",
+    "subgenre": "industrialtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/industrialtechno%2026.mp3"
+  },
+  {
+    "id": "000290.mp3",
+    "artist": "rrose",
+    "title": "waterfall",
+    "bpm": "125",
+    "subgenre": "industrialtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/industrialtechno%2027.mp3"
+  },
+  {
+    "id": "000291.mp3",
+    "artist": "phasefatale",
+    "title": "reversedawn",
+    "bpm": "130",
+    "subgenre": "industrialtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/industrialtechno%2028.mp3"
+  },
+  {
+    "id": "000292.mp3",
+    "artist": "uvb",
+    "title": "mixtion",
+    "bpm": "135",
+    "subgenre": "industrialtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/industrialtechno%2029.mp3"
+  },
+  {
+    "id": "000293.mp3",
+    "artist": "silentservant",
+    "title": "speedandviolence",
+    "bpm": "130",
+    "subgenre": "industrialtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/industrialtechno%2030.mp3"
+  },
+  {
+    "id": "000294.mp3",
+    "artist": "silentservant",
+    "title": "loprofundo",
+    "bpm": "130",
+    "subgenre": "industrialtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/industrialtechno%2031.mp3"
+  },
+  {
+    "id": "000295.mp3",
+    "artist": "orphx",
+    "title": "cutthrough",
+    "bpm": "126",
+    "subgenre": "industrialtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/industrialtechno%2032.mp3"
+  },
+  {
+    "id": "000296.mp3",
+    "artist": "jkflesh",
+    "title": "boundlesssubmission",
+    "bpm": "100",
+    "subgenre": "industrialtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/industrialtechno%2033.mp3"
+  },
+  {
+    "id": "000297.mp3",
+    "artist": "scalameriya",
+    "title": "kepslok",
+    "bpm": "100",
+    "subgenre": "industrialtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/industrialtechno%2034.mp3"
+  },
+  {
+    "id": "000298.mp3",
+    "artist": "marceldettmann",
+    "title": "apron",
+    "bpm": "130",
+    "subgenre": "industrialtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/industrialtechno%2035.mp3"
+  },
+  {
+    "id": "000299.mp3",
+    "artist": "basmooy",
+    "title": "rage",
+    "bpm": "129",
+    "subgenre": "industrialtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/industrialtechno%2036.mp3"
+  },
+  {
+    "id": "000300.mp3",
+    "artist": "nous",
+    "title": "feeltheagony",
+    "bpm": "74",
+    "subgenre": "industrialtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/industrialtechno%2037.mp3"
+  },
+  {
+    "id": "000301.mp3",
+    "artist": "morsure",
+    "title": "rush",
+    "bpm": "77",
+    "subgenre": "industrialtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/industrialtechno%2038.mp3"
+  },
+  {
+    "id": "000302.mp3",
+    "artist": "pwalker",
+    "title": "egotod",
+    "bpm": "75",
+    "subgenre": "industrialtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/industrialtechno%2039.mp3"
+  },
+  {
+    "id": "000303.mp3",
+    "artist": "koszmar",
+    "title": "omegaarch",
+    "bpm": "146",
+    "subgenre": "industrialtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/industrialtechno%2040.mp3"
+  },
+  {
+    "id": "000304.mp3",
+    "artist": "sanlopez",
+    "title": "ataraxia",
+    "bpm": "74",
+    "subgenre": "industrialtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/industrialtechno%2041.mp3"
+  },
+  {
+    "id": "000305.mp3",
+    "artist": "ogts",
+    "title": "celestialburden",
+    "bpm": "146",
+    "subgenre": "industrialtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/industrialtechno%2042.mp3"
+  },
+  {
+    "id": "000306.mp3",
+    "artist": "nhls",
+    "title": "nitches(originalmix)",
+    "bpm": "73",
+    "subgenre": "industrialtechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/industrialtechno%2043.mp3"
+  },
+  {
+    "id": "000307.mp3",
+    "artist": "adriatique",
+    "title": "racer",
+    "bpm": "125",
+    "subgenre": "melodic",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/melodic1.mp3"
+  },
+  {
+    "id": "000308.mp3",
+    "artist": "taleofus",
+    "title": "nova",
+    "bpm": "123",
+    "subgenre": "melodic",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/melodic2.mp3"
+  },
+  {
+    "id": "000309.mp3",
+    "artist": "anymaandchrisavantgarde",
+    "title": "consciousness",
+    "bpm": "126",
+    "subgenre": "melodic",
+    "audio_url": null
+  },
+  {
+    "id": "000310.mp3",
+    "artist": "bicep",
+    "title": "meli",
+    "bpm": "127",
+    "subgenre": "melodic",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/melodic4.mp3"
+  },
+  {
+    "id": "000311.mp3",
+    "artist": "camelphatandjemcooke",
+    "title": "silenced",
+    "bpm": "61",
+    "subgenre": "melodic",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/melodic5.mp3"
+  },
+  {
+    "id": "000312.mp3",
+    "artist": "kevindevries",
+    "title": "dancewithme",
+    "bpm": "124",
+    "subgenre": "melodic",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/melodic6.mp3"
+  },
+  {
+    "id": "000313.mp3",
+    "artist": "mindagainst",
+    "title": "walkingaway",
+    "bpm": "122",
+    "subgenre": "melodic",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/melodic7.mp3"
+  },
+  {
+    "id": "000314.mp3",
+    "artist": "mindagainst",
+    "title": "avalon",
+    "bpm": "124",
+    "subgenre": "melodic",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/melodic8.mp3"
+  },
+  {
+    "id": "000315.mp3",
+    "artist": "taleofus",
+    "title": "anotherearth",
+    "bpm": "122",
+    "subgenre": "melodic",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/melodic9.mp3"
+  },
+  {
+    "id": "000316.mp3",
+    "artist": "anyma",
+    "title": "forevermore",
+    "bpm": "124",
+    "subgenre": "melodic",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/melodic10.mp3"
+  },
+  {
+    "id": "000317.mp3",
+    "artist": "anyma",
+    "title": "walkingwithaghost",
+    "bpm": "122",
+    "subgenre": "melodic",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/melodic11.mp3"
+  },
+  {
+    "id": "000318.mp3",
+    "artist": "anymaandrebuke",
+    "title": "syren",
+    "bpm": "126",
+    "subgenre": "melodic",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/melodic12.mp3"
+  },
+  {
+    "id": "000319.mp3",
+    "artist": "camelphat",
+    "title": "cola",
+    "bpm": "124",
+    "subgenre": "melodic",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/melodic13.mp3"
+  },
+  {
+    "id": "000320.mp3",
+    "artist": "camelphat",
+    "title": "forafeeling",
+    "bpm": "124",
+    "subgenre": "melodic",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/melodic14.mp3"
+  },
+  {
+    "id": "000321.mp3",
+    "artist": "artbat",
+    "title": "upperground",
+    "bpm": "124",
+    "subgenre": "melodic",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/melodic15.mp3"
+  },
+  {
+    "id": "000322.mp3",
+    "artist": "artbatanddinolenny",
+    "title": "fading",
+    "bpm": "122",
+    "subgenre": "melodic",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/melodic16.mp3"
+  },
+  {
+    "id": "000323.mp3",
+    "artist": "artbat",
+    "title": "horizon",
+    "bpm": "124",
+    "subgenre": "melodic",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/melodic17.mp3"
+  },
+  {
+    "id": "000324.mp3",
+    "artist": "agentsoftime",
+    "title": "dreamvision",
+    "bpm": "122",
+    "subgenre": "melodic",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/melodic18.mp3"
+  },
+  {
+    "id": "000325.mp3",
+    "artist": "kevindevriesandmaup",
+    "title": "metro",
+    "bpm": "126",
+    "subgenre": "melodic",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/melodic19.mp3"
+  },
+  {
+    "id": "000326.mp3",
+    "artist": "kevindevries",
+    "title": "dancewithmeextended",
+    "bpm": "124",
+    "subgenre": "melodic",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/melodic20.mp3"
+  },
+  {
+    "id": "000327.mp3",
+    "artist": "massano",
+    "title": "thefeeling",
+    "bpm": "124",
+    "subgenre": "melodic",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/melodic21.mp3"
+  },
+  {
+    "id": "000328.mp3",
+    "artist": "mathame",
+    "title": "skywalking",
+    "bpm": "124",
+    "subgenre": "melodic",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/melodic22.mp3"
+  },
+  {
+    "id": "000329.mp3",
+    "artist": "mathame",
+    "title": "sowhat",
+    "bpm": "125",
+    "subgenre": "melodic",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/melodic23.mp3"
+  },
+  {
+    "id": "000330.mp3",
+    "artist": "stephanbodzin",
+    "title": "singularity",
+    "bpm": "125",
+    "subgenre": "melodic",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/melodic24.mp3"
+  },
+  {
+    "id": "000331.mp3",
+    "artist": "stephanbodzin",
+    "title": "strand",
+    "bpm": "124",
+    "subgenre": "melodic",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/melodic25.mp3"
+  },
+  {
+    "id": "000332.mp3",
+    "artist": "hiddenempire",
+    "title": "blackbeauty",
+    "bpm": "123",
+    "subgenre": "melodic",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/melodic26.mp3"
+  },
+  {
+    "id": "000333.mp3",
+    "artist": "colyn",
+    "title": "conceptsoflove",
+    "bpm": "120",
+    "subgenre": "melodic",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/melodic27.mp3"
+  },
+  {
+    "id": "000334.mp3",
+    "artist": "colyn",
+    "title": "thefutureisthepast",
+    "bpm": "122",
+    "subgenre": "melodic",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/melodic28.mp3"
+  },
+  {
+    "id": "000335.mp3",
+    "artist": "adriatique",
+    "title": "home",
+    "bpm": "123",
+    "subgenre": "melodic",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/melodic29.mp3"
+  },
+  {
+    "id": "000336.mp3",
+    "artist": "monolink",
+    "title": "returntoozartbatremix",
+    "bpm": "123",
+    "subgenre": "melodic",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/melodic30.mp3"
+  },
+  {
+    "id": "000337.mp3",
+    "artist": "monolink",
+    "title": "fatheroceanbenbohmerremix",
+    "bpm": "120",
+    "subgenre": "melodic",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/melodic31.mp3"
+  },
+  {
+    "id": "000338.mp3",
+    "artist": "benbohmer",
+    "title": "beyondbeliefs",
+    "bpm": "122",
+    "subgenre": "melodic",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/melodic32.mp3"
+  },
+  {
+    "id": "000339.mp3",
+    "artist": "benbohmer",
+    "title": "afterearth",
+    "bpm": "121",
+    "subgenre": "melodic",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/melodic33.mp3"
+  },
+  {
+    "id": "000340.mp3",
+    "artist": "innellea",
+    "title": "theworldreturns",
+    "bpm": "122",
+    "subgenre": "melodic",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/melodic34.mp3"
+  },
+  {
+    "id": "000341.mp3",
+    "artist": "innellea",
+    "title": "anailuj",
+    "bpm": "122",
+    "subgenre": "melodic",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/melodic35.mp3"
+  },
+  {
+    "id": "000342.mp3",
+    "artist": "kolsch",
+    "title": "grey",
+    "bpm": "124",
+    "subgenre": "melodic",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/melodic36.mp3"
+  },
+  {
+    "id": "000343.mp3",
+    "artist": "kolsch",
+    "title": "deralte",
+    "bpm": "124",
+    "subgenre": "melodic",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/melodic37.mp3"
+  },
+  {
+    "id": "000344.mp3",
+    "artist": "rufusdusol",
+    "title": "innerbloomsasharemix",
+    "bpm": "119",
+    "subgenre": "melodic",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/melodic38.mp3"
+  },
+  {
+    "id": "000345.mp3",
+    "artist": "rufusdusol",
+    "title": "underwateradamportremix",
+    "bpm": "120",
+    "subgenre": "melodic",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/melodic39.mp3"
+  },
+  {
+    "id": "000346.mp3",
+    "artist": "bicep",
+    "title": "glue",
+    "bpm": "123",
+    "subgenre": "melodic",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/melodic40.mp3"
+  },
+  {
+    "id": "000347.mp3",
+    "artist": "bicep",
+    "title": "aura",
+    "bpm": "124",
+    "subgenre": "melodic",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/melodic41.mp3"
+  },
+  {
+    "id": "000348.mp3",
+    "artist": "recondite",
+    "title": "levo",
+    "bpm": "121",
+    "subgenre": "melodic",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/melodic42.mp3"
+  },
+  {
+    "id": "000349.mp3",
+    "artist": "recondite",
+    "title": "phalanx",
+    "bpm": "123",
+    "subgenre": "melodic",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/melodic43.mp3"
+  },
+  {
+    "id": "000350.mp3",
+    "artist": "stephanjolk",
+    "title": "worldisabeautifulplace",
+    "bpm": "122",
+    "subgenre": "melodic",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/melodic44.mp3"
+  },
+  {
+    "id": "000351.mp3",
+    "artist": "stephanbodzin",
+    "title": "al009",
+    "bpm": "122",
+    "subgenre": "minimal",
+    "audio_url": null
+  },
+  {
+    "id": "000352.mp3",
+    "artist": "lost",
+    "title": "memory",
+    "bpm": "125",
+    "subgenre": "minimal",
+    "audio_url": null
+  },
+  {
+    "id": "000353.mp3",
+    "artist": "untitled",
+    "title": "mozzyrekordersquenzandcipo",
+    "bpm": "134",
+    "subgenre": "minimal",
+    "audio_url": null
+  },
+  {
+    "id": "000354.mp3",
+    "artist": "ricardovillalobos",
+    "title": "dexter",
+    "bpm": "129",
+    "subgenre": "minimal",
+    "audio_url": null
+  },
+  {
+    "id": "000355.mp3",
+    "artist": "plastikman",
+    "title": "spastik",
+    "bpm": "123",
+    "subgenre": "minimal",
+    "audio_url": null
+  },
+  {
+    "id": "000356.mp3",
+    "artist": "thomasbrinkmann",
+    "title": "loplop",
+    "bpm": "122",
+    "subgenre": "minimal",
+    "audio_url": null
+  },
+  {
+    "id": "000357.mp3",
+    "artist": "troypierce",
+    "title": "25bitches",
+    "bpm": "127",
+    "subgenre": "minimaltechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/minimaltechno1.mp3"
+  },
+  {
+    "id": "000358.mp3",
+    "artist": "adambeyer",
+    "title": "remainingsiii",
+    "bpm": "134",
+    "subgenre": "minimaltechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/minimaltechno2.mp3"
+  },
+  {
+    "id": "000359.mp3",
+    "artist": "archiehamilton&danfarserelli",
+    "title": "ladbrookegroove",
+    "bpm": "124",
+    "subgenre": "minimaltechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/minimaltechno3.mp3"
+  },
+  {
+    "id": "000360.mp3",
+    "artist": "audion",
+    "title": "mouthtomouth",
+    "bpm": "125",
+    "subgenre": "minimaltechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/minimaltechno4.mp3"
+  },
+  {
+    "id": "000361.mp3",
+    "artist": "babyford",
+    "title": "deadeye",
+    "bpm": "128",
+    "subgenre": "minimaltechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/minimaltechno5.mp3"
+  },
+  {
+    "id": "000362.mp3",
+    "artist": "richiehawtin",
+    "title": "closecombined",
+    "bpm": "128",
+    "subgenre": "minimaltechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/minimaltechno%206.mp3"
+  },
+  {
+    "id": "000363.mp3",
+    "artist": "cristicons&dewalta",
+    "title": "withinspace",
+    "bpm": "123",
+    "subgenre": "minimaltechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/minimaltechno%207.mp3"
+  },
+  {
+    "id": "000364.mp3",
+    "artist": "saschadive",
+    "title": "deepestamerica",
+    "bpm": "inconnu",
+    "subgenre": "minimaltechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/minimaltechno%208.mp3"
+  },
+  {
+    "id": "000365.mp3",
+    "artist": "delanosmith",
+    "title": "wires",
+    "bpm": "127",
+    "subgenre": "minimaltechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/minimaltechno%209.mp3"
+  },
+  {
+    "id": "000366.mp3",
+    "artist": "enzosiragusa",
+    "title": "desire",
+    "bpm": "126",
+    "subgenre": "minimaltechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/minimaltechno%2010.mp3"
+  },
+  {
+    "id": "000367.mp3",
+    "artist": "ekkohaus",
+    "title": "adrive",
+    "bpm": "120",
+    "subgenre": "minimaltechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/minimaltechno%2011.mp3"
+  },
+  {
+    "id": "000368.mp3",
+    "artist": "gman",
+    "title": "quovadis",
+    "bpm": "132",
+    "subgenre": "minimaltechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/minimaltechno%2012.mp3"
+  },
+  {
+    "id": "000369.mp3",
+    "artist": "guti",
+    "title": "hope",
+    "bpm": "122",
+    "subgenre": "minimaltechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/minimaltechno%2013.mp3"
+  },
+  {
+    "id": "000370.mp3",
+    "artist": "heartthrob",
+    "title": "babykate",
+    "bpm": "125",
+    "subgenre": "minimaltechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/minimaltechno%2014.mp3"
+  },
+  {
+    "id": "000371.mp3",
+    "artist": "ionludwig",
+    "title": "fullanswers",
+    "bpm": "123",
+    "subgenre": "minimaltechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/minimaltechno%2015.mp3"
+  },
+  {
+    "id": "000372.mp3",
+    "artist": "janeret",
+    "title": "scape",
+    "bpm": "127",
+    "subgenre": "minimaltechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/minimaltechno%2016.mp3"
+  },
+  {
+    "id": "000373.mp3",
+    "artist": "johntejada",
+    "title": "sucre",
+    "bpm": "125",
+    "subgenre": "minimaltechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/minimaltechno%2017.mp3"
+  },
+  {
+    "id": "000374.mp3",
+    "artist": "kabaleundliebe",
+    "title": "mumblingyeah",
+    "bpm": "129",
+    "subgenre": "minimaltechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/minimaltechno%2018.mp3"
+  },
+  {
+    "id": "000375.mp3",
+    "artist": "barem",
+    "title": "kolimar",
+    "bpm": "inconnu",
+    "subgenre": "minimaltechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/minimaltechno%2019.mp3"
+  },
+  {
+    "id": "000376.mp3",
+    "artist": "locodice",
+    "title": "harissa",
+    "bpm": "130",
+    "subgenre": "minimaltechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/minimaltechno%2020.mp3"
+  },
+  {
+    "id": "000377.mp3",
+    "artist": "luciano",
+    "title": "riseofangel",
+    "bpm": "125",
+    "subgenre": "minimaltechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/minimaltechno%2021.mp3"
+  },
+  {
+    "id": "000378.mp3",
+    "artist": "maceoplex",
+    "title": "vibeyourlove",
+    "bpm": "122",
+    "subgenre": "minimaltechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/minimaltechno%2022.mp3"
+  },
+  {
+    "id": "000379.mp3",
+    "artist": "marcocarola",
+    "title": "playitloud!",
+    "bpm": "124",
+    "subgenre": "minimaltechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/minimaltechno%2023.mp3"
+  },
+  {
+    "id": "000380.mp3",
+    "artist": "mathewjonson",
+    "title": "marionette",
+    "bpm": "129",
+    "subgenre": "minimaltechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/minimaltechno%2024.mp3"
+  },
+  {
+    "id": "000381.mp3",
+    "artist": "matthiastanzmann",
+    "title": "chano",
+    "bpm": "125",
+    "subgenre": "minimaltechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/minimaltechno%2025.mp3"
+  },
+  {
+    "id": "000382.mp3",
+    "artist": "merv",
+    "title": "dust",
+    "bpm": "130",
+    "subgenre": "minimaltechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/minimaltechno%2026.mp3"
+  },
+  {
+    "id": "000383.mp3",
+    "artist": "mihaipopoviciu",
+    "title": "sandstone",
+    "bpm": "123",
+    "subgenre": "minimaltechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/minimaltechno%2027.mp3"
+  },
+  {
+    "id": "000384.mp3",
+    "artist": "minilogue",
+    "title": "animals",
+    "bpm": "123",
+    "subgenre": "minimaltechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/minimaltechno%2028.mp3"
+  },
+  {
+    "id": "000385.mp3",
+    "artist": "pacoosuna",
+    "title": "groovebass",
+    "bpm": "128",
+    "subgenre": "minimaltechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/minimaltechno%2029.mp3"
+  },
+  {
+    "id": "000386.mp3",
+    "artist": "petreinspirescu",
+    "title": "ladoipasi",
+    "bpm": "125",
+    "subgenre": "minimaltechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/minimaltechno%2030.mp3"
+  },
+  {
+    "id": "000387.mp3",
+    "artist": "plastikman",
+    "title": "spastik",
+    "bpm": "128",
+    "subgenre": "minimaltechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/minimaltechno%2031.mp3"
+  },
+  {
+    "id": "000388.mp3",
+    "artist": "premiesku",
+    "title": "constant",
+    "bpm": "123",
+    "subgenre": "minimaltechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/minimaltechno%2032.mp3"
+  },
+  {
+    "id": "000389.mp3",
+    "artist": "raresh",
+    "title": "vivaltu",
+    "bpm": "120",
+    "subgenre": "minimaltechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/minimaltechno%2033.mp3"
+  },
+  {
+    "id": "000390.mp3",
+    "artist": "ricardovillalobos",
+    "title": "easylee",
+    "bpm": "129",
+    "subgenre": "minimaltechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/minimaltechno%2034.mp3"
+  },
+  {
+    "id": "000391.mp3",
+    "artist": "ricardovillalobos",
+    "title": "whatyousayismorethanicansay",
+    "bpm": "104",
+    "subgenre": "minimaltechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/minimaltechno%2035.mp3"
+  },
+  {
+    "id": "000392.mp3",
+    "artist": "roberthood",
+    "title": "minimalminded",
+    "bpm": "129",
+    "subgenre": "minimaltechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/minimaltechno%2036.mp3"
+  },
+  {
+    "id": "000393.mp3",
+    "artist": "sit",
+    "title": "comearound",
+    "bpm": "126",
+    "subgenre": "minimaltechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/minimaltechno%2037.mp3"
+  },
+  {
+    "id": "000394.mp3",
+    "artist": "depechemode",
+    "title": "thesinnerinme(ricardovillalobosconclaveremix)",
+    "bpm": "124",
+    "subgenre": "minimaltechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/minimaltechno%2038.mp3"
+  },
+  {
+    "id": "000395.mp3",
+    "artist": "traumer",
+    "title": "hoodlum",
+    "bpm": "123",
+    "subgenre": "minimaltechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/minimaltechno%2039.mp3"
+  },
+  {
+    "id": "000396.mp3",
+    "artist": "zendid",
+    "title": "discodance",
+    "bpm": "128",
+    "subgenre": "minimaltechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/minimaltechno%2040.mp3"
+  },
+  {
+    "id": "000397.mp3",
+    "artist": "zendid",
+    "title": "secondway",
+    "bpm": "127",
+    "subgenre": "minimaltechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/minimaltechno%2041.mp3"
+  },
+  {
+    "id": "000398.mp3",
+    "artist": "zendid",
+    "title": "understlite",
+    "bpm": "127",
+    "subgenre": "minimaltechno",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/minimaltechno%2042.mp3"
+  },
+  {
+    "id": "000399.mp3",
+    "artist": "astralprojection",
+    "title": "mahadeva",
+    "bpm": "150",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance1.mp3"
+  },
+  {
+    "id": "000400.mp3",
+    "artist": "1200micrograms",
+    "title": "ayahuasca",
+    "bpm": "144",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance2.mp3"
+  },
+  {
+    "id": "000401.mp3",
+    "artist": "electricuniverse",
+    "title": "theprayer",
+    "bpm": "145",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance3.mp3"
+  },
+  {
+    "id": "000402.mp3",
+    "artist": "gms",
+    "title": "juice",
+    "bpm": "148",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance4.mp3"
+  },
+  {
+    "id": "000403.mp3",
+    "artist": "hallucinogen",
+    "title": "lsd",
+    "bpm": "186",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance5.mp3"
+  },
+  {
+    "id": "000404.mp3",
+    "artist": "junoreactor",
+    "title": "congafury",
+    "bpm": "160",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance6.mp3"
+  },
+  {
+    "id": "000405.mp3",
+    "artist": "1200micrograms",
+    "title": "hashish",
+    "bpm": "71",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance%207.mp3"
+  },
+  {
+    "id": "000406.mp3",
+    "artist": "1200micrograms",
+    "title": "mescaline",
+    "bpm": "149",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance%208.mp3"
+  },
+  {
+    "id": "000407.mp3",
+    "artist": "aceventura",
+    "title": "presence",
+    "bpm": "130",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance%209.mp3"
+  },
+  {
+    "id": "000408.mp3",
+    "artist": "aceventura",
+    "title": "stompingground",
+    "bpm": "136",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance%2010.mp3"
+  },
+  {
+    "id": "000409.mp3",
+    "artist": "talamasca",
+    "title": "aries",
+    "bpm": "149",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance%2011.mp3"
+  },
+  {
+    "id": "000410.mp3",
+    "artist": "astralprojection",
+    "title": "peoplecanfly",
+    "bpm": "139",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance%2012.mp3"
+  },
+  {
+    "id": "000411.mp3",
+    "artist": "astrix",
+    "title": "deepjunglewalk",
+    "bpm": "138",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance%2013.mp3"
+  },
+  {
+    "id": "000412.mp3",
+    "artist": "astrix",
+    "title": "highonmel",
+    "bpm": "140",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance%2014.mp3"
+  },
+  {
+    "id": "000413.mp3",
+    "artist": "astrixatomicpulse",
+    "title": "valirus",
+    "bpm": "135",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance%2015.mp3"
+  },
+  {
+    "id": "000414.mp3",
+    "artist": "atmos",
+    "title": "kleinaberdoctor",
+    "bpm": "140",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance%2016.mp3"
+  },
+  {
+    "id": "000415.mp3",
+    "artist": "bambooforest",
+    "title": "breath",
+    "bpm": "146",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance%2017.mp3"
+  },
+  {
+    "id": "000416.mp3",
+    "artist": "chakraedimis",
+    "title": "xfileoriginalmix",
+    "bpm": "138",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance%2018.mp3"
+  },
+  {
+    "id": "000417.mp3",
+    "artist": "domestic",
+    "title": "simulated",
+    "bpm": "140",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance%2019.mp3"
+  },
+  {
+    "id": "000418.mp3",
+    "artist": "electricuniverse",
+    "title": "theprayer",
+    "bpm": "146",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance%2020.mp3"
+  },
+  {
+    "id": "000419.mp3",
+    "artist": "electricuniverse",
+    "title": "onlineinformation",
+    "bpm": "144",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance%2021.mp3"
+  },
+  {
+    "id": "000420.mp3",
+    "artist": "etnica",
+    "title": "triptonite",
+    "bpm": "134",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance%2022.mp3"
+  },
+  {
+    "id": "000421.mp3",
+    "artist": "gms",
+    "title": "juice",
+    "bpm": "149",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance%2023.mp3"
+  },
+  {
+    "id": "000422.mp3",
+    "artist": "gms",
+    "title": "shrek",
+    "bpm": "146",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance%2024.mp3"
+  },
+  {
+    "id": "000423.mp3",
+    "artist": "gms",
+    "title": "thegrowlyfamily",
+    "bpm": "70",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance%2025.mp3"
+  },
+  {
+    "id": "000424.mp3",
+    "artist": "hallucinogen",
+    "title": "gammagoblins",
+    "bpm": "149",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance%2026.mp3"
+  },
+  {
+    "id": "000425.mp3",
+    "artist": "hilighttribe",
+    "title": "freetibetviniviciremix",
+    "bpm": "69",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance%2027.mp3"
+  },
+  {
+    "id": "000426.mp3",
+    "artist": "infectedmushroom",
+    "title": "bustamove",
+    "bpm": "146",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance%2028.mp3"
+  },
+  {
+    "id": "000427.mp3",
+    "artist": "infectedmushroom",
+    "title": "iwish",
+    "bpm": "146",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance%2029.mp3"
+  },
+  {
+    "id": "000428.mp3",
+    "artist": "infectedmushrooms",
+    "title": "convertingvegetarians",
+    "bpm": "80",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance%2030.mp3"
+  },
+  {
+    "id": "000429.mp3",
+    "artist": "junoreactor",
+    "title": "congafury",
+    "bpm": "80",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance%2031.mp3"
+  },
+  {
+    "id": "000430.mp3",
+    "artist": "junoreactor",
+    "title": "pistolero",
+    "bpm": "142",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance%2032.mp3"
+  },
+  {
+    "id": "000431.mp3",
+    "artist": "liquidsoul",
+    "title": "haveyouever",
+    "bpm": "135",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance%2033.mp3"
+  },
+  {
+    "id": "000432.mp3",
+    "artist": "loud",
+    "title": "smalltalkozoraedit",
+    "bpm": "72",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance%2034.mp3"
+  },
+  {
+    "id": "000433.mp3",
+    "artist": "manwithnoname",
+    "title": "sugarrush",
+    "bpm": "70",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance%2035.mp3"
+  },
+  {
+    "id": "000434.mp3",
+    "artist": "manwithnoname",
+    "title": "teleport1996",
+    "bpm": "136",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance%2036.mp3"
+  },
+  {
+    "id": "000435.mp3",
+    "artist": "outsiders",
+    "title": "spiralofcolours",
+    "bpm": "144",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance%2037.mp3"
+  },
+  {
+    "id": "000436.mp3",
+    "artist": "shpongle",
+    "title": "divinemomentsoftruth",
+    "bpm": "121",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance%2038.mp3"
+  },
+  {
+    "id": "000437.mp3",
+    "artist": "shpongle",
+    "title": "nothingissomethingworthdoing",
+    "bpm": "118",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance%2039.mp3"
+  },
+  {
+    "id": "000438.mp3",
+    "artist": "shpongle",
+    "title": "aroundtheworldinateadaze",
+    "bpm": "150",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance%2040.mp3"
+  },
+  {
+    "id": "000439.mp3",
+    "artist": "spacetribe",
+    "title": "allyouneedisspiritandnothing",
+    "bpm": "69",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance%2041.mp3"
+  },
+  {
+    "id": "000440.mp3",
+    "artist": "spacetribe",
+    "title": "youcanbeanything",
+    "bpm": "147",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance%2042.mp3"
+  },
+  {
+    "id": "000441.mp3",
+    "artist": "sub6",
+    "title": "standwithme",
+    "bpm": "143",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance%2043.mp3"
+  },
+  {
+    "id": "000442.mp3",
+    "artist": "talamasca",
+    "title": "afrenchmaninmumbai",
+    "bpm": "142",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance%2044.mp3"
+  },
+  {
+    "id": "000443.mp3",
+    "artist": "verticalmode",
+    "title": "luckynumber",
+    "bpm": "138",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance%2045.mp3"
+  },
+  {
+    "id": "000444.mp3",
+    "artist": "vinivici",
+    "title": "thetribe",
+    "bpm": "69",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance%2046.mp3"
+  },
+  {
+    "id": "000445.mp3",
+    "artist": "xdream",
+    "title": "panicinparadise",
+    "bpm": "149",
+    "subgenre": "psytrance",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/psytrance%2047.mp3"
+  },
+  {
+    "id": "000446.mp3",
+    "artist": "britishmurderboys",
+    "title": "learnyourlesson",
+    "bpm": "134",
+    "subgenre": "ukbreak",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ukbreak1.mp3"
+  },
+  {
+    "id": "000447.mp3",
+    "artist": "jamesruskin",
+    "title": "work",
+    "bpm": "138",
+    "subgenre": "ukbreak",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ukbreak2.mp3"
+  },
+  {
+    "id": "000448.mp3",
+    "artist": "lukeslater",
+    "title": "bodyfreefall",
+    "bpm": "133",
+    "subgenre": "ukbreak",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ukbreak3.mp3"
+  },
+  {
+    "id": "000449.mp3",
+    "artist": "surgeon",
+    "title": "magneze",
+    "bpm": "135",
+    "subgenre": "ukbreak",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ukbreak4.mp3"
+  },
+  {
+    "id": "000450.mp3",
+    "artist": "planetaryassaultsystems",
+    "title": "booster",
+    "bpm": "132",
+    "subgenre": "ukbreak",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ukbreak5.mp3"
+  },
+  {
+    "id": "000451.mp3",
+    "artist": "regis",
+    "title": "speaktome",
+    "bpm": "138",
+    "subgenre": "ukbreak",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/ukbreak6.mp3"
+  },
+  {
+    "id": "000452.mp3",
+    "artist": "batu",
+    "title": "offcourt",
+    "bpm": "122",
+    "subgenre": "ukbreak",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/uk%20break%207.mp3"
+  },
+  {
+    "id": "000453.mp3",
+    "artist": "biscits",
+    "title": "sundown",
+    "bpm": "125",
+    "subgenre": "ukbreak",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/uk%20break%208.mp3"
+  },
+  {
+    "id": "000454.mp3",
+    "artist": "blawan",
+    "title": "gettingmedown",
+    "bpm": "124",
+    "subgenre": "ukbreak",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/uk%20break%209.mp3"
+  },
+  {
+    "id": "000455.mp3",
+    "artist": "blawan",
+    "title": "klade",
+    "bpm": "129",
+    "subgenre": "ukbreak",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/uk%20break%2010.mp3"
+  },
+  {
+    "id": "000456.mp3",
+    "artist": "blawan",
+    "title": "north",
+    "bpm": "130",
+    "subgenre": "ukbreak",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/uk%20break%2011.mp3"
+  },
+  {
+    "id": "000457.mp3",
+    "artist": "brunofurlan",
+    "title": "thefunk",
+    "bpm": "126",
+    "subgenre": "ukbreak",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/uk%20break%2012.mp3"
+  },
+  {
+    "id": "000458.mp3",
+    "artist": "camelphat",
+    "title": "cola",
+    "bpm": "61",
+    "subgenre": "ukbreak",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/uk%20break%2013.mp3"
+  },
+  {
+    "id": "000459.mp3",
+    "artist": "chrislake",
+    "title": "turnoffthelights",
+    "bpm": "125",
+    "subgenre": "ukbreak",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/uk%20break%2014.mp3"
+  },
+  {
+    "id": "000460.mp3",
+    "artist": "claptone",
+    "title": "noeyes",
+    "bpm": "120",
+    "subgenre": "ukbreak",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/uk%20break%2015.mp3"
+  },
+  {
+    "id": "000461.mp3",
+    "artist": "clouds",
+    "title": "chainedtoadeadcamel",
+    "bpm": "130",
+    "subgenre": "ukbreak",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/uk%20break%2016.mp3"
+  },
+  {
+    "id": "000462.mp3",
+    "artist": "clouds",
+    "title": "completecontrol",
+    "bpm": "129",
+    "subgenre": "ukbreak",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/uk%20break%2017.mp3"
+  },
+  {
+    "id": "000463.mp3",
+    "artist": "detlef",
+    "title": "swagon",
+    "bpm": "125",
+    "subgenre": "ukbreak",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/uk%20break%2018.mp3"
+  },
+  {
+    "id": "000464.mp3",
+    "artist": "eatseverything",
+    "title": "bigdiscs",
+    "bpm": "123",
+    "subgenre": "ukbreak",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/uk%20break%2019.mp3"
+  },
+  {
+    "id": "000465.mp3",
+    "artist": "fisher",
+    "title": "losingit",
+    "bpm": "125",
+    "subgenre": "ukbreak",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/uk%20break%2020.mp3"
+  },
+  {
+    "id": "000466.mp3",
+    "artist": "greenvelvetpatricktopping",
+    "title": "voicemail",
+    "bpm": "124",
+    "subgenre": "ukbreak",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/uk%20break%2021.mp3"
+  },
+  {
+    "id": "000467.mp3",
+    "artist": "hotsince82",
+    "title": "buggin",
+    "bpm": "124",
+    "subgenre": "ukbreak",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/uk%20break%2022.mp3"
+  },
+  {
+    "id": "000468.mp3",
+    "artist": "jesseperez",
+    "title": "whatyousayboutmymomma",
+    "bpm": "122",
+    "subgenre": "ukbreak",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/uk%20break%2023.mp3"
+  },
+  {
+    "id": "000469.mp3",
+    "artist": "johnsummit",
+    "title": "deepend",
+    "bpm": "126",
+    "subgenre": "ukbreak",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/uk%20break%2024.mp3"
+  },
+  {
+    "id": "000470.mp3",
+    "artist": "joyorbison",
+    "title": "bigroomtechhousetool",
+    "bpm": "125",
+    "subgenre": "ukbreak",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/uk%20break%2025.mp3"
+  },
+  {
+    "id": "000471.mp3",
+    "artist": "joyorbison",
+    "title": "gretquette",
+    "bpm": "130",
+    "subgenre": "ukbreak",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/uk%20break%2026.mp3"
+  },
+  {
+    "id": "000472.mp3",
+    "artist": "karenn",
+    "title": "paceyourself",
+    "bpm": "133",
+    "subgenre": "ukbreak",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/uk%20break%2027.mp3"
+  },
+  {
+    "id": "000473.mp3",
+    "artist": "latmun",
+    "title": "def",
+    "bpm": "124",
+    "subgenre": "ukbreak",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/uk%20break%2028.mp3"
+  },
+  {
+    "id": "000474.mp3",
+    "artist": "matjoe",
+    "title": "nighthawk",
+    "bpm": "124",
+    "subgenre": "ukbreak",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/uk%20break%2029.mp3"
+  },
+  {
+    "id": "000475.mp3",
+    "artist": "matrodasanpacho",
+    "title": "lapasion",
+    "bpm": "126",
+    "subgenre": "ukbreak",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/uk%20break%2030.mp3"
+  },
+  {
+    "id": "000476.mp3",
+    "artist": "michaelbibi",
+    "title": "hangingtree",
+    "bpm": "127",
+    "subgenre": "ukbreak",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/uk%20break%2031.mp3"
+  },
+  {
+    "id": "000477.mp3",
+    "artist": "objekt",
+    "title": "cactus",
+    "bpm": "124",
+    "subgenre": "ukbreak",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/uk%20break%2032.mp3"
+  },
+  {
+    "id": "000478.mp3",
+    "artist": "overmono",
+    "title": "goodlies",
+    "bpm": "126",
+    "subgenre": "ukbreak",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/uk%20break%2033.mp3"
+  },
+  {
+    "id": "000479.mp3",
+    "artist": "overmono",
+    "title": "letigre",
+    "bpm": "139",
+    "subgenre": "ukbreak",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/uk%20break%2034.mp3"
+  },
+  {
+    "id": "000480.mp3",
+    "artist": "pearsonsound",
+    "title": "blanked",
+    "bpm": "136",
+    "subgenre": "ukbreak",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/uk%20break%2035.mp3"
+  },
+  {
+    "id": "000481.mp3",
+    "artist": "pearsonsound",
+    "title": "gridlock",
+    "bpm": "125",
+    "subgenre": "ukbreak",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/uk%20break%2036.mp3"
+  },
+  {
+    "id": "000482.mp3",
+    "artist": "randomer",
+    "title": "bring",
+    "bpm": "125",
+    "subgenre": "ukbreak",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/uk%20break%2037.mp3"
+  },
+  {
+    "id": "000483.mp3",
+    "artist": "regis",
+    "title": "executionground",
+    "bpm": "136",
+    "subgenre": "ukbreak",
+    "audio_url": null
+  },
+  {
+    "id": "000484.mp3",
+    "artist": "shibasan",
+    "title": "okay",
+    "bpm": "123",
+    "subgenre": "ukbreak",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/uk%20break%2039.mp3"
+  },
+  {
+    "id": "000485.mp3",
+    "artist": "skeemask",
+    "title": "dial274",
+    "bpm": "132",
+    "subgenre": "ukbreak",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/uk%20break%2040.mp3"
+  },
+  {
+    "id": "000486.mp3",
+    "artist": "solardo",
+    "title": "besomebody",
+    "bpm": "125",
+    "subgenre": "ukbreak",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/uk%20break%2041.mp3"
+  },
+  {
+    "id": "000487.mp3",
+    "artist": "specialrequest",
+    "title": "spectralfrequency",
+    "bpm": "82",
+    "subgenre": "ukbreak",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/uk%20break%2042.mp3"
+  },
+  {
+    "id": "000488.mp3",
+    "artist": "specialrequest",
+    "title": "vortex150",
+    "bpm": "76",
+    "subgenre": "ukbreak",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/uk%20break%2043.mp3"
+  },
+  {
+    "id": "000489.mp3",
+    "artist": "specialrequest",
+    "title": "hackneyparrot",
+    "bpm": "65",
+    "subgenre": "ukbreak",
+    "audio_url": "https://pub-d7d7efc728c74f3e9341a69d21ffcb81.r2.dev/uk%20break%2044.mp3"
+  }
+]

@@ -24,3 +24,79 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+/* ===== DJTOOL MOTION SYSTEM ===== */
+
+:root{
+  --ease-premium: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ---- Background glows “breath” ---- */
+@keyframes glowBreath {
+  0%   { transform: translateZ(0) scale(1.00); opacity: 0.18; }
+  100% { transform: translateZ(0) scale(1.04); opacity: 0.24; }
+}
+
+@keyframes glowBreathAnalyzing {
+  0%   { transform: translateZ(0) scale(1.00); opacity: 0.22; }
+  100% { transform: translateZ(0) scale(1.05); opacity: 0.29; }
+}
+
+/* Mets cette classe sur ton wrapper global */
+.djtool {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+/* Mets cette classe sur le container qui contient tes 3 blobs */
+.djtool__glows {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+}
+
+/* Mets cette classe sur chaque blob */
+.djtool__glow {
+  will-change: transform, opacity;
+  animation: glowBreath 8s ease-in-out infinite alternate;
+}
+
+/* Quand analyzing: sur le wrapper => .djtool.is-analyzing */
+.djtool.is-analyzing .djtool__glow {
+  animation: glowBreathAnalyzing 6s ease-in-out infinite alternate;
+}
+
+/* ---- “Analyzing…” text pulse ---- */
+@keyframes analyzingPulse {
+  0% { opacity: 0.35; }
+  50% { opacity: 0.70; }
+  100% { opacity: 0.35; }
+}
+
+.analyzing-pulse {
+  animation: analyzingPulse 900ms ease-in-out infinite;
+}
+
+/* ---- Result reveal (fade + optional blur) ---- */
+@keyframes resultReveal {
+  0% { opacity: 0; filter: blur(6px); }
+  100% { opacity: 1; filter: blur(0px); }
+}
+
+.result-reveal {
+  animation: resultReveal 280ms var(--ease-premium) both;
+}
+
+/* ---- Micro transition for changing track line ---- */
+.fade-swap {
+  transition: opacity 160ms var(--ease-premium);
+}
+
+/* ---- Buttons: click feedback (subtle) ---- */
+.djbtn {
+  transition: transform 140ms var(--ease-premium), opacity 140ms var(--ease-premium);
+}
+
+.djbtn:active {
+  transform: scale(0.98);
+}
