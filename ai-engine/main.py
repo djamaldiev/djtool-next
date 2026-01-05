@@ -145,7 +145,9 @@ class Handler(BaseHTTPRequestHandler):
 
 
 def run():
-    server = HTTPServer(("127.0.0.1", 8000), Handler)
+    HOST = os.environ.get("HOST", "0.0.0.0")
+    PORT = int(os.environ.get("PORT", "8000"))
+    server = HTTPServer((HOST, PORT), Handler)
     print("✅ ai-engine running on http://127.0.0.1:8000")
     print("   GET  /health")
     print("   POST /recognize   (JSON filename OR upload multipart file)")
